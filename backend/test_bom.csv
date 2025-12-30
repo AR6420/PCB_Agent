@@ -1,0 +1,4 @@
+Reference,Value,Footprint,Description
+BT1,3V,Battery:BatteryHolder_Keystone_1058_1x2032,3V Battery
+R1,220R,Resistor_SMD:R_0805_2012Metric,220 Ohm Resistor
+D1,Red LED,LED_SMD:LED_0805_2012Metric,Red LED

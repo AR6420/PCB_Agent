@@ -1,0 +1,7 @@
+Reference,Value,Footprint,Description,Quantity
+R1,1K,Resistor_SMD:R_0805_2012Metric,1K Ohm Resistor,2
+R2,10K,Resistor_SMD:R_0805_2012Metric,10K Ohm Resistor,1
+D1,Red LED,LED_SMD:LED_0805_2012Metric,Red LED,1
+D2,Green LED,LED_SMD:LED_0805_2012Metric,Green LED,1
+C1,100nF,Capacitor_SMD:C_0805_2012Metric,100nF Capacitor,1
+U1,ATmega328P,Package_QFP:TQFP-32_7x7mm_P0.8mm,Microcontroller,1

@@ -1,0 +1,162 @@
+{
+  "navigation_to_bom": {
+    "tab_clicked": true,
+    "bom_content_found": true
+  },
+  "bom_upload": {
+    "success": true
+  },
+  "mode_selection": {
+    "elements_found": [
+      {
+        "selector": "text=Processing Mode",
+        "text": "Processing Mode",
+        "visible": true
+      },
+      {
+        "selector": "text=Connection Wizard",
+        "text": "Connection Wizard",
+        "visible": true
+      },
+      {
+        "selector": "text=Auto",
+        "text": "Auto Generation",
+        "visible": true
+      },
+      {
+        "selector": "text=Auto",
+        "text": "Auto Generation",
+        "visible": true
+      },
+      {
+        "selector": "text=Auto",
+        "text": "\u2022 Fast, automated schematic generation",
+        "visible": true
+      },
+      {
+        "selector": "text=Auto",
+        "text": "Automatic",
+        "visible": true
+      },
+      {
+        "selector": "text=Manual",
+        "text": "Manual",
+        "visible": true
+      },
+      {
+        "selector": "text=Wizard",
+        "text": "Connection Wizard",
+        "visible": true
+      },
+      {
+        "selector": "button:has-text(\"Auto\")",
+        "text": "Automatic",
+        "visible": true
+      },
+      {
+        "selector": "div:has-text(\"Select\")",
+        "text": "PCB Design WorkflowWorkflowBOMUpload PCBPCB ViewRoutingStep 1 of 5BOM Processing & S-Expression GenerationBOM File UploadFormat Tipstest_bom_tab.csv0.2 KB \u2022 text/csvParse BOMProcessing ModeAuto GenerationSwitch ModeAuto Generation\u2022 Fast, automated schematic generation\u2022 AI-powered component analysis\u2022 Intelligent net label creation\u2022 Best for standard circuitsConnection Wizard\u2022 Interactive connection creation\u2022 Real-time validation feedback\u2022 Visual circuit editor\u2022 Perfect for complex circuitsComponent Library IntegrationEnable Library SearchAutomaticManualAI Generation (gpt-oss:120b)AI Generation UnavailableUsing traditional generation with professional circuit symbols.To enable AI generation:1. Start Ollama: ollama serve2. Install model: ollama pull gpt-oss:120bS-Expression ConfigurationShow SettingsStart S-Expression GenerationSelected: test_bom_tab.csv",
+        "visible": true
+      },
+      {
+        "selector": "div:has-text(\"Select\")",
+        "text": "PCB Design WorkflowWorkflowBOMUpload PCBPCB ViewRoutingStep 1 of 5BOM Processing & S-Expression GenerationBOM File UploadFormat Tipstest_bom_tab.csv0.2 KB \u2022 text/csvParse BOMProcessing ModeAuto GenerationSwitch ModeAuto Generation\u2022 Fast, automated schematic generation\u2022 AI-powered component analysis\u2022 Intelligent net label creation\u2022 Best for standard circuitsConnection Wizard\u2022 Interactive connection creation\u2022 Real-time validation feedback\u2022 Visual circuit editor\u2022 Perfect for complex circuitsComponent Library IntegrationEnable Library SearchAutomaticManualAI Generation (gpt-oss:120b)AI Generation UnavailableUsing traditional generation with professional circuit symbols.To enable AI generation:1. Start Ollama: ollama serve2. Install model: ollama pull gpt-oss:120bS-Expression ConfigurationShow SettingsStart S-Expression GenerationSelected: test_bom_tab.csv",
+        "visible": true
+      },
+      {
+        "selector": "div:has-text(\"Select\")",
+        "text": "BOM Processing & S-Expression GenerationBOM File UploadFormat Tipstest_bom_tab.csv0.2 KB \u2022 text/csvParse BOMProcessing ModeAuto GenerationSwitch ModeAuto Generation\u2022 Fast, automated schematic generation\u2022 AI-powered component analysis\u2022 Intelligent net label creation\u2022 Best for standard circuitsConnection Wizard\u2022 Interactive connection creation\u2022 Real-time validation feedback\u2022 Visual circuit editor\u2022 Perfect for complex circuitsComponent Library IntegrationEnable Library SearchAutomaticManualAI Generation (gpt-oss:120b)AI Generation UnavailableUsing traditional generation with professional circuit symbols.To enable AI generation:1. Start Ollama: ollama serve2. Install model: ollama pull gpt-oss:120bS-Expression ConfigurationShow SettingsStart S-Expression GenerationSelected: test_bom_tab.csv",
+        "visible": true
+      },
+      {
+        "selector": "div:has-text(\"Select\")",
+        "text": "Selected: test_bom_tab.csv",
+        "visible": true
+      },
+      {
+        "selector": "div:has-text(\"Mode\")",
+        "text": "PCB Design WorkflowWorkflowBOMUpload PCBPCB ViewRoutingStep 1 of 5BOM Processing & S-Expression GenerationBOM File UploadFormat Tipstest_bom_tab.csv0.2 KB \u2022 text/csvParse BOMProcessing ModeAuto GenerationSwitch ModeAuto Generation\u2022 Fast, automated schematic generation\u2022 AI-powered component analysis\u2022 Intelligent net label creation\u2022 Best for standard circuitsConnection Wizard\u2022 Interactive connection creation\u2022 Real-time validation feedback\u2022 Visual circuit editor\u2022 Perfect for complex circuitsComponent Library IntegrationEnable Library SearchAutomaticManualAI Generation (gpt-oss:120b)AI Generation UnavailableUsing traditional generation with professional circuit symbols.To enable AI generation:1. Start Ollama: ollama serve2. Install model: ollama pull gpt-oss:120bS-Expression ConfigurationShow SettingsStart S-Expression GenerationSelected: test_bom_tab.csv",
+        "visible": true
+      },
+      {
+        "selector": "div:has-text(\"Mode\")",
+        "text": "PCB Design WorkflowWorkflowBOMUpload PCBPCB ViewRoutingStep 1 of 5BOM Processing & S-Expression GenerationBOM File UploadFormat Tipstest_bom_tab.csv0.2 KB \u2022 text/csvParse BOMProcessing ModeAuto GenerationSwitch ModeAuto Generation\u2022 Fast, automated schematic generation\u2022 AI-powered component analysis\u2022 Intelligent net label creation\u2022 Best for standard circuitsConnection Wizard\u2022 Interactive connection creation\u2022 Real-time validation feedback\u2022 Visual circuit editor\u2022 Perfect for complex circuitsComponent Library IntegrationEnable Library SearchAutomaticManualAI Generation (gpt-oss:120b)AI Generation UnavailableUsing traditional generation with professional circuit symbols.To enable AI generation:1. Start Ollama: ollama serve2. Install model: ollama pull gpt-oss:120bS-Expression ConfigurationShow SettingsStart S-Expression GenerationSelected: test_bom_tab.csv",
+        "visible": true
+      },
+      {
+        "selector": "div:has-text(\"Mode\")",
+        "text": "BOM Processing & S-Expression GenerationBOM File UploadFormat Tipstest_bom_tab.csv0.2 KB \u2022 text/csvParse BOMProcessing ModeAuto GenerationSwitch ModeAuto Generation\u2022 Fast, automated schematic generation\u2022 AI-powered component analysis\u2022 Intelligent net label creation\u2022 Best for standard circuitsConnection Wizard\u2022 Interactive connection creation\u2022 Real-time validation feedback\u2022 Visual circuit editor\u2022 Perfect for complex circuitsComponent Library IntegrationEnable Library SearchAutomaticManualAI Generation (gpt-oss:120b)AI Generation UnavailableUsing traditional generation with professional circuit symbols.To enable AI generation:1. Start Ollama: ollama serve2. Install model: ollama pull gpt-oss:120bS-Expression ConfigurationShow SettingsStart S-Expression GenerationSelected: test_bom_tab.csv",
+        "visible": true
+      },
+      {
+        "selector": "div:has-text(\"Mode\")",
+        "text": "BOM File UploadFormat Tipstest_bom_tab.csv0.2 KB \u2022 text/csvParse BOMProcessing ModeAuto GenerationSwitch ModeAuto Generation\u2022 Fast, automated schematic generation\u2022 AI-powered component analysis\u2022 Intelligent net label creation\u2022 Best for standard circuitsConnection Wizard\u2022 Interactive connection creation\u2022 Real-time validation feedback\u2022 Visual circuit editor\u2022 Perfect for complex circuitsComponent Library IntegrationEnable Library SearchAutomaticManualAI Generation (gpt-oss:120b)AI Generation UnavailableUsing traditional generation with professional circuit symbols.To enable AI generation:1. Start Ollama: ollama serve2. Install model: ollama pull gpt-oss:120bS-Expression ConfigurationShow SettingsStart S-Expression Generation",
+        "visible": true
+      },
+      {
+        "selector": "div:has-text(\"Mode\")",
+        "text": "Processing ModeAuto GenerationSwitch ModeAuto Generation\u2022 Fast, automated schematic generation\u2022 AI-powered component analysis\u2022 Intelligent net label creation\u2022 Best for standard circuitsConnection Wizard\u2022 Interactive connection creation\u2022 Real-time validation feedback\u2022 Visual circuit editor\u2022 Perfect for complex circuitsComponent Library IntegrationEnable Library SearchAutomaticManualAI Generation (gpt-oss:120b)AI Generation UnavailableUsing traditional generation with professional circuit symbols.To enable AI generation:1. Start Ollama: ollama serve2. Install model: ollama pull gpt-oss:120bS-Expression ConfigurationShow SettingsStart S-Expression Generation",
+        "visible": true
+      },
+      {
+        "selector": "div:has-text(\"Mode\")",
+        "text": "Processing ModeAuto GenerationSwitch ModeAuto Generation\u2022 Fast, automated schematic generation\u2022 AI-powered component analysis\u2022 Intelligent net label creation\u2022 Best for standard circuitsConnection Wizard\u2022 Interactive connection creation\u2022 Real-time validation feedback\u2022 Visual circuit editor\u2022 Perfect for complex circuitsComponent Library IntegrationEnable Library SearchAutomaticManualAI Generation (gpt-oss:120b)AI Generation UnavailableUsing traditional generation with professional circuit symbols.To enable AI generation:1. Start Ollama: ollama serve2. Install model: ollama pull gpt-oss:120bS-Expression ConfigurationShow SettingsStart S-Expression Generation",
+        "visible": true
+      },
+      {
+        "selector": "div:has-text(\"Mode\")",
+        "text": "Processing ModeAuto GenerationSwitch ModeAuto Generation\u2022 Fast, automated schematic generation\u2022 AI-powered component analysis\u2022 Intelligent net label creation\u2022 Best for standard circuitsConnection Wizard\u2022 Interactive connection creation\u2022 Real-time validation feedback\u2022 Visual circuit editor\u2022 Perfect for complex circuits",
+        "visible": true
+      },
+      {
+        "selector": "div:has-text(\"Mode\")",
+        "text": "Processing ModeAuto GenerationSwitch Mode",
+        "visible": true
+      },
+      {
+        "selector": "div:has-text(\"Mode\")",
+        "text": "Processing ModeAuto Generation",
+        "visible": true
+      },
+      {
+        "selector": "div:has-text(\"Mode\")",
+        "text": "Processing Mode",
+        "visible": true
+      },
+      {
+        "selector": "div:has-text(\"Mode\")",
+        "text": "AI Generation (gpt-oss:120b)AI Generation UnavailableUsing traditional generation with professional circuit symbols.To enable AI generation:1. Start Ollama: ollama serve2. Install model: ollama pull gpt-oss:120b",
+        "visible": true
+      },
+      {
+        "selector": "div:has-text(\"Mode\")",
+        "text": "AI Generation UnavailableUsing traditional generation with professional circuit symbols.To enable AI generation:1. Start Ollama: ollama serve2. Install model: ollama pull gpt-oss:120b",
+        "visible": true
+      },
+      {
+        "selector": "div:has-text(\"Mode\")",
+        "text": "To enable AI generation:1. Start Ollama: ollama serve2. Install model: ollama pull gpt-oss:120b",
+        "visible": true
+      }
+    ],
+    "wizard_option_found": true,
+    "wizard_selected": true
+  },
+  "wizard_activation": {
+    "process_clicked": true
+  },
+  "wizard_interface": {
+    "elements_found": 0,
+    "elements": [],
+    "modes_found": []
+  },
+  "issues": [],
+  "screenshots": [
+    "bom_tab_loaded.png",
+    "bom_uploaded.png",
+    "mode_selection.png",
+    "after_process.png",
+    "error_screenshot.png"
+  ],
+  "fatal_error": "Page.query_selector_all: Unexpected token \"=\" while parsing css selector \"button:has-text(\"Skip\"), text=Skip Wizard, input[value*=\"skip\"]\". Did you mean to CSS.escape it?"
+}

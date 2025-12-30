@@ -1,0 +1,11 @@
+Reference,Value,Footprint,Quantity,Manufacturer,Part Number,Description,Datasheet
+R1,10k,0805,1,Yageo,RC0805FR-0710KL,Resistor SMD 0805,https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_11.pdf
+R2,4.7k,0805,1,Yageo,RC0805FR-074K7L,Resistor SMD 0805,https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_11.pdf
+R3,100,0805,1,Yageo,RC0805FR-07100RL,Resistor SMD 0805,https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_11.pdf
+C1,100n,0805,1,Kemet,C0805C104K5RACTU,Capacitor SMD 0805,https://content.kemet.com/datasheets/KEM_C1002_X7R_SMD.pdf
+C2,10u,0805,1,Kemet,C0805C106K8PACTU,Capacitor SMD 0805,https://content.kemet.com/datasheets/KEM_C1002_X7R_SMD.pdf
+C3,22p,0805,1,Kemet,C0805C220J5GACTU,Capacitor SMD 0805,https://content.kemet.com/datasheets/KEM_C1002_X7R_SMD.pdf
+LED1,Red,0805,1,Kingbright,APT2012EC,LED SMD 0805,https://www.kingbrightusa.com/images/catalog/SPEC/APT2012EC.pdf
+D1,1N4148,SOD-123,1,Diodes Inc,1N4148W-7-F,Diode SMD SOD-123,https://www.diodes.com/assets/Datasheets/ds30086.pdf
+Q1,2N2222,SOT-23,1,ON Semi,MMBT2222ALT1G,Transistor NPN SOT-23,https://www.onsemi.com/pub/Collateral/MMBT2222ALT1-D.PDF
+U1,LM358,SOIC-8,1,Texas Instruments,LM358DR,Op Amp Dual SOIC-8,https://www.ti.com/lit/ds/symlink/lm358.pdf

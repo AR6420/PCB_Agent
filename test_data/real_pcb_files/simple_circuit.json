@@ -1,0 +1,157 @@
+{
+  "project_name": "Simple LED Circuit",
+  "design_rules": {
+    "min_trace_width": 0.1,
+    "min_via_size": 0.2,
+    "min_spacing": 0.1
+  },
+  "board_dimensions": {
+    "width": 50.0,
+    "height": 30.0,
+    "thickness": 1.6
+  },
+  "layers": [
+    {
+      "layer_id": 1,
+      "name": "Top",
+      "type": "signal",
+      "visible": true
+    },
+    {
+      "layer_id": 2,
+      "name": "Bottom",
+      "type": "signal",
+      "visible": true
+    },
+    {
+      "layer_id": 3,
+      "name": "TopSilk",
+      "type": "silkscreen",
+      "visible": true
+    },
+    {
+      "layer_id": 4,
+      "name": "TopMask",
+      "type": "soldermask",
+      "visible": true
+    }
+  ],
+  "components": [
+    {
+      "reference": "R1",
+      "type": "resistor",
+      "value": "1k",
+      "footprint": "R_0603",
+      "x": 10.0,
+      "y": 15.0,
+      "rotation": 0,
+      "layer": "top",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 9.0,
+          "y": 15.0
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 11.0,
+          "y": 15.0
+        }
+      ]
+    },
+    {
+      "reference": "LED1",
+      "type": "led",
+      "value": "RED",
+      "footprint": "LED_0603",
+      "x": 25.0,
+      "y": 15.0,
+      "rotation": 0,
+      "layer": "top",
+      "pins": [
+        {
+          "number": "1",
+          "name": "A",
+          "x": 24.0,
+          "y": 15.0
+        },
+        {
+          "number": "2",
+          "name": "K",
+          "x": 26.0,
+          "y": 15.0
+        }
+      ]
+    },
+    {
+      "reference": "J1",
+      "type": "connector",
+      "value": "CONN_2",
+      "footprint": "PinHeader_1x02",
+      "x": 5.0,
+      "y": 20.0,
+      "rotation": 0,
+      "layer": "top",
+      "pins": [
+        {
+          "number": "1",
+          "name": "VCC",
+          "x": 5.0,
+          "y": 21.0
+        },
+        {
+          "number": "2",
+          "name": "GND",
+          "x": 5.0,
+          "y": 19.0
+        }
+      ]
+    }
+  ],
+  "nets": [
+    {
+      "name": "VCC",
+      "net_class": "power",
+      "pins": [
+        {
+          "component_ref": "J1",
+          "pin_number": "1"
+        },
+        {
+          "component_ref": "R1",
+          "pin_number": "1"
+        }
+      ]
+    },
+    {
+      "name": "LED_ANODE",
+      "net_class": "signal",
+      "pins": [
+        {
+          "component_ref": "R1",
+          "pin_number": "2"
+        },
+        {
+          "component_ref": "LED1",
+          "pin_number": "1"
+        }
+      ]
+    },
+    {
+      "name": "GND",
+      "net_class": "power",
+      "pins": [
+        {
+          "component_ref": "J1",
+          "pin_number": "2"
+        },
+        {
+          "component_ref": "LED1",
+          "pin_number": "2"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,296 @@
+(kicad_sch (version 20230121) (generator "PCB Agent v2 Dynamic")
+
+  (uuid "740732be-3626-4e16-bdbb-eaceeb2672b6")
+
+  (paper "A4")
+
+  (title_block
+    (title "KiCad Standard Symbols Test")
+    (date "2025-07-25")
+    (rev "4.0")
+    (company "Standard Library Validation")
+    (comment 1 "Generated from BOM with 20 components")
+    (comment 2 "Dynamic schematic based on actual BOM data"))
+
+  (symbol (lib_id "Device:U") (at 50 50 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "5bcb94c9-89ff-475d-9ba5-9ef5e80d9643")
+    (property "Reference" "U1" (at 55 48 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "STM32F103C8T6" (at 55 52 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Package_QFP:LQFP-48_7x7mm_P0.5mm" (at 50 55 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (instances
+      (project ""
+        (path "/"
+          (reference "U1") (unit 1)))))
+
+  (symbol (lib_id "Device:U") (at 75 50 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "5c0883c5-c89a-44f6-9edc-7e077969172b")
+    (property "Reference" "U2" (at 80 48 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "AMS1117-3.3" (at 80 52 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2" (at 75 55 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (instances
+      (project ""
+        (path "/"
+          (reference "U2") (unit 1)))))
+
+  (symbol (lib_id "Device:R") (at 100 50 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "2dda584d-e45c-428f-a0db-7fba40a2d17b")
+    (property "Reference" "R1" (at 105 48 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "10K" (at 105 52 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 100 55 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (instances
+      (project ""
+        (path "/"
+          (reference "R1") (unit 1)))))
+
+  (symbol (lib_id "Device:R") (at 125 50 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "d13b69a7-90e1-4cae-ae9a-0891b343abec")
+    (property "Reference" "R2" (at 130 48 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "10K" (at 130 52 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 125 55 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (instances
+      (project ""
+        (path "/"
+          (reference "R2") (unit 1)))))
+
+  (symbol (lib_id "Device:R") (at 150 50 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "47f09059-deae-41b7-8356-73b805cf94d1")
+    (property "Reference" "R3" (at 155 48 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "330" (at 155 52 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 150 55 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (instances
+      (project ""
+        (path "/"
+          (reference "R3") (unit 1)))))
+
+  (symbol (lib_id "Device:R") (at 50 75 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "d7bcf59e-8f23-431e-9a3b-5ab21e945db8")
+    (property "Reference" "R4" (at 55 73 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "330" (at 55 77 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 50 80 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (instances
+      (project ""
+        (path "/"
+          (reference "R4") (unit 1)))))
+
+  (symbol (lib_id "Device:C") (at 75 75 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "f776c5c5-3504-4ea0-97b2-c5066254d230")
+    (property "Reference" "C1" (at 80 73 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "100nF" (at 80 77 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 75 80 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (instances
+      (project ""
+        (path "/"
+          (reference "C1") (unit 1)))))
+
+  (symbol (lib_id "Device:C") (at 100 75 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "2d6ae018-47f9-4b70-9aa5-6253af8fefcb")
+    (property "Reference" "C2" (at 105 73 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "100nF" (at 105 77 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 100 80 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (instances
+      (project ""
+        (path "/"
+          (reference "C2") (unit 1)))))
+
+  (symbol (lib_id "Device:C") (at 125 75 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "4454f56f-bccf-4780-892e-18b6d05ecbea")
+    (property "Reference" "C3" (at 130 73 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "10uF" (at 130 77 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 125 80 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (instances
+      (project ""
+        (path "/"
+          (reference "C3") (unit 1)))))
+
+  (symbol (lib_id "Device:C") (at 150 75 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "5f7cfde7-3f99-4149-bf4b-6e6c289addc3")
+    (property "Reference" "C4" (at 155 73 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "22pF" (at 155 77 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 150 80 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (instances
+      (project ""
+        (path "/"
+          (reference "C4") (unit 1)))))
+
+  (symbol (lib_id "Device:C") (at 50 100 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "23d71aad-91f8-49be-bca6-49ca7272be8f")
+    (property "Reference" "C5" (at 55 98 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "22pF" (at 55 102 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 50 105 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (instances
+      (project ""
+        (path "/"
+          (reference "C5") (unit 1)))))
+
+  (symbol (lib_id "Device:LED") (at 75 100 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "2e2becdb-7353-441c-a5b9-b3d7d6597448")
+    (property "Reference" "LED1" (at 80 98 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "Red" (at 80 102 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "LED_SMD:LED_0805_2012Metric" (at 75 105 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (instances
+      (project ""
+        (path "/"
+          (reference "LED1") (unit 1)))))
+
+  (symbol (lib_id "Device:LED") (at 100 100 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "702d47d9-c4a9-43f3-b8b5-582b6fe6937a")
+    (property "Reference" "LED2" (at 105 98 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "Green" (at 105 102 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "LED_SMD:LED_0805_2012Metric" (at 100 105 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (instances
+      (project ""
+        (path "/"
+          (reference "LED2") (unit 1)))))
+
+  (symbol (lib_id "Device:LED") (at 125 100 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "524cd906-c595-4898-8bdc-45b8974d5add")
+    (property "Reference" "LED3" (at 130 98 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "Blue" (at 130 102 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "LED_SMD:LED_0805_2012Metric" (at 125 105 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (instances
+      (project ""
+        (path "/"
+          (reference "LED3") (unit 1)))))
+
+  (symbol (lib_id "Switch:SW_Push") (at 150 100 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "e882f008-2dca-4448-95f2-15804f38f6bf")
+    (property "Reference" "SW1" (at 155 98 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "RESET" (at 155 102 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Button_Switch_SMD:SW_SPST_SKQG_WithStem" (at 150 105 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (instances
+      (project ""
+        (path "/"
+          (reference "SW1") (unit 1)))))
+
+  (symbol (lib_id "Switch:SW_Push") (at 50 125 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "4a46ae4a-0372-45f6-8526-710a3bbb2644")
+    (property "Reference" "SW2" (at 55 123 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "BOOT" (at 55 127 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Button_Switch_SMD:SW_SPST_SKQG_WithStem" (at 50 130 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (instances
+      (project ""
+        (path "/"
+          (reference "SW2") (unit 1)))))
+
+  (symbol (lib_id "Device:Crystal") (at 75 125 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "8b22e9e3-4299-402c-b8de-8c3f9d397279")
+    (property "Reference" "Y1" (at 80 123 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "8MHz" (at 80 127 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Crystal:Crystal_SMD_HC49-SD" (at 75 130 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (instances
+      (project ""
+        (path "/"
+          (reference "Y1") (unit 1)))))
+
+  (symbol (lib_id "Connector_Generic:Conn_01x02") (at 100 125 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "4d4389ff-7753-45ac-8ee1-ca76817f19e8")
+    (property "Reference" "J1" (at 105 123 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "USB-C" (at 105 127 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Connector_USB:USB_C_Receptacle_GCT_USB4085" (at 100 130 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (instances
+      (project ""
+        (path "/"
+          (reference "J1") (unit 1)))))
+
+  (symbol (lib_id "Connector_Generic:Conn_01x02") (at 125 125 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "6899ea8e-3b87-473b-abbf-c14d17e5f822")
+    (property "Reference" "J2" (at 130 123 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "PROG" (at 130 127 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical" (at 125 130 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (instances
+      (project ""
+        (path "/"
+          (reference "J2") (unit 1)))))
+
+  (symbol (lib_id "Connector_Generic:Conn_01x02") (at 150 125 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "5abc8712-6e52-40e6-898e-7afa9482a222")
+    (property "Reference" "J3" (at 155 123 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "GPIO" (at 155 127 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical" (at 150 130 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (instances
+      (project ""
+        (path "/"
+          (reference "J3") (unit 1)))))
+
+  (sheet_instances
+    (path "/" (page "1"))))

@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>KiCad Compatibility Test Report</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .header { background-color: #f0f0f0; padding: 20px; border-radius: 5px; }
+        .summary { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; margin: 20px 0; }
+        .metric { background-color: #e8f4f8; padding: 15px; border-radius: 5px; text-align: center; }
+        .metric h3 { margin: 0 0 10px 0; color: #2c3e50; }
+        .metric .value { font-size: 24px; font-weight: bold; color: #3498db; }
+        .results { margin: 20px 0; }
+        .result { background-color: #f9f9f9; padding: 15px; margin: 10px 0; border-radius: 5px; border-left: 4px solid #ccc; }
+        .result.success { border-left-color: #27ae60; }
+        .result.failure { border-left-color: #e74c3c; }
+        .compatibility { display: inline-block; padding: 5px 10px; border-radius: 3px; color: white; font-size: 12px; }
+        .compatibility.full { background-color: #27ae60; }
+        .compatibility.compatible { background-color: #f39c12; }
+        .compatibility.partial { background-color: #e67e22; }
+        .compatibility.incompatible { background-color: #e74c3c; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+        th, td { padding: 10px; text-align: left; border-bottom: 1px solid #ddd; }
+        th { background-color: #f0f0f0; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>🔧 KiCad Compatibility Test Report</h1>
+        <p>Generated on 2025-07-09 10:01:22</p>
+    </div>
+    
+    <div class="summary">
+        <div class="metric">
+            <h3>Total Tests</h3>
+            <div class="value">6</div>
+        </div>
+        <div class="metric">
+            <h3>Success Rate</h3>
+            <div class="value">66.7%</div>
+        </div>
+        <div class="metric">
+            <h3>Total Duration</h3>
+            <div class="value">0.07s</div>
+        </div>
+        <div class="metric">
+            <h3>KiCad Available</h3>
+            <div class="value">No</div>
+        </div>
+    </div>
+    
+    <h2>📊 Compatibility Distribution</h2>
+    <table>
+        <tr><th>Level</th><th>Count</th><th>Percentage</th></tr>
+<tr><td><span class='compatibility partial'>PARTIAL</span></td><td>4</td><td>100.0%</td></tr>
+
+    </table>
+    
+    <h2>📋 Test Results</h2>
+    <div class="results">
+
+        <div class="result success">
+            <h3>✅ PASS complex_bom.csv</h3>
+
+            <p><strong>Components:</strong> 45</p>
+            <p><strong>Compatibility:</strong> <span class="compatibility partial">PARTIAL</span> (score: 0.68)</p>
+            <p><strong>Validation Issues:</strong> 21 (3 errors, 18 warnings)</p>
+            <p><strong>Duration:</strong> 0.02s</p>
+            <p><strong>S-expression Size:</strong> 73900 bytes</p>
+        </div>
+
+        <div class="result failure">
+            <h3>❌ FAIL edge_cases_bom.csv</h3>
+<p><strong>Error:</strong> No components found in BOM file</p>        </div>
+
+        <div class="result failure">
+            <h3>❌ FAIL invalid_bom.csv</h3>
+<p><strong>Error:</strong> No components found in BOM file</p>        </div>
+
+        <div class="result success">
+            <h3>✅ PASS large_bom.csv</h3>
+
+            <p><strong>Components:</strong> 124</p>
+            <p><strong>Compatibility:</strong> <span class="compatibility partial">PARTIAL</span> (score: 0.69)</p>
+            <p><strong>Validation Issues:</strong> 23 (3 errors, 20 warnings)</p>
+            <p><strong>Duration:</strong> 0.04s</p>
+            <p><strong>S-expression Size:</strong> 164830 bytes</p>
+        </div>
+
+        <div class="result success">
+            <h3>✅ PASS simple_bom.csv</h3>
+
+            <p><strong>Components:</strong> 10</p>
+            <p><strong>Compatibility:</strong> <span class="compatibility partial">PARTIAL</span> (score: 0.67)</p>
+            <p><strong>Validation Issues:</strong> 11 (3 errors, 8 warnings)</p>
+            <p><strong>Duration:</strong> 0.00s</p>
+            <p><strong>S-expression Size:</strong> 16792 bytes</p>
+        </div>
+
+        <div class="result success">
+            <h3>✅ PASS simple_bom.json</h3>
+
+            <p><strong>Components:</strong> 8</p>
+            <p><strong>Compatibility:</strong> <span class="compatibility partial">PARTIAL</span> (score: 0.67)</p>
+            <p><strong>Validation Issues:</strong> 11 (3 errors, 8 warnings)</p>
+            <p><strong>Duration:</strong> 0.00s</p>
+            <p><strong>S-expression Size:</strong> 15936 bytes</p>
+        </div>
+
+    </div>
+</body>
+</html>

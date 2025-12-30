@@ -1,0 +1,86 @@
+(kicad_sch
+  (version 20230819)
+  (generator "BOM Converter")
+  (generator_version "1.0")
+  
+  (uuid "12345678-1234-1234-1234-123456789abc")
+  
+  (paper "A4")
+  
+  (title_block
+    (title "Minimal Valid KiCad Schematic")
+    (date "2024-01-01")
+    (rev "1.0")
+    (company "Example Corporation")
+    (comment 1 "This is a minimal valid KiCad schematic file")
+    (comment 2 "Generated from BOM data")
+  )
+  
+  (lib_symbols
+    (symbol "Device:R" 
+      (property "Reference" "R" 
+        (at 0 0 0)
+        (effects (font (size 1.27 1.27)))
+      )
+      (property "Value" "R" 
+        (at 0 0 0)
+        (effects (font (size 1.27 1.27)))
+      )
+      (property "Footprint" "" 
+        (at 0 0 0)
+        (effects (font (size 1.27 1.27)) hide)
+      )
+      (property "Datasheet" "~" 
+        (at 0 0 0)
+        (effects (font (size 1.27 1.27)) hide)
+      )
+    )
+  )
+  
+  (symbol 
+    (lib_id "Device:R")
+    (at 50.8 50.8 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "87654321-4321-4321-4321-210987654321")
+    
+    (property "Reference" "R1" 
+      (at 50.8 48.26 0)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Value" "10k" 
+      (at 50.8 53.34 0)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric" 
+      (at 50.8 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Datasheet" "~" 
+      (at 50.8 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Description" "Resistor 10kΩ ±1% 0805" 
+      (at 50.8 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    
+    (pin "1" (uuid "11111111-1111-1111-1111-111111111111"))
+    (pin "2" (uuid "22222222-2222-2222-2222-222222222222"))
+    
+    (instances
+      (project "minimal_example"
+        (path "/"
+          (reference "R1")
+          (unit 1)
+        )
+      )
+    )
+  )
+  
+  (sheet_instances
+    (path "/" (page "1"))
+  )
+)

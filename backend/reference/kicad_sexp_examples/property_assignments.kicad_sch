@@ -1,0 +1,468 @@
+(kicad_sch
+  (version 20230819)
+  (generator "BOM Converter")
+  (generator_version "1.0")
+  
+  (uuid "prop-assign-1234-5678-9abc-def123456789")
+  
+  (paper "A4")
+  
+  (title_block
+    (title "Property Assignment Examples")
+    (date "2024-01-01")
+    (rev "1.0")
+    (company "Example Corporation")
+    (comment 1 "Demonstrates correct property assignment formatting")
+    (comment 2 "Shows various property types and their proper syntax")
+    (comment 3 "Includes visibility, effects, and positioning examples")
+  )
+  
+  (lib_symbols
+    (symbol "Device:R" 
+      (property "Reference" "R" 
+        (at 0 0 0)
+        (effects (font (size 1.27 1.27)))
+      )
+      (property "Value" "R" 
+        (at 0 0 0)
+        (effects (font (size 1.27 1.27)))
+      )
+      (property "Footprint" "" 
+        (at 0 0 0)
+        (effects (font (size 1.27 1.27)) hide)
+      )
+      (property "Datasheet" "~" 
+        (at 0 0 0)
+        (effects (font (size 1.27 1.27)) hide)
+      )
+    )
+  )
+  
+  ; Example 1: Basic property assignments with standard visibility
+  (symbol 
+    (lib_id "Device:R")
+    (at 50.8 50.8 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "basic-props-1234-5678-9abc-def123456789")
+    
+    ; Required properties - always visible
+    (property "Reference" "R1" 
+      (at 50.8 48.26 0)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Value" "10k" 
+      (at 50.8 53.34 0)
+      (effects (font (size 1.27 1.27)))
+    )
+    
+    ; Standard hidden properties
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric" 
+      (at 50.8 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Datasheet" "~" 
+      (at 50.8 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Description" "Resistor 10kΩ ±1% 0805" 
+      (at 50.8 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    
+    (pin "1" (uuid "r1-pin1-basic-1111-2222-3333-444444444444"))
+    (pin "2" (uuid "r1-pin2-basic-5555-6666-7777-888888888888"))
+    
+    (instances
+      (project "property_assignments"
+        (path "/"
+          (reference "R1")
+          (unit 1)
+        )
+      )
+    )
+  )
+  
+  ; Example 2: Properties with different font sizes and styles
+  (symbol 
+    (lib_id "Device:R")
+    (at 76.2 50.8 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "font-props-abcd-ef12-3456-789012345678")
+    
+    ; Reference with larger font
+    (property "Reference" "R2" 
+      (at 76.2 48.26 0)
+      (effects (font (size 1.5 1.5) bold))
+    )
+    ; Value with smaller font
+    (property "Value" "100Ω" 
+      (at 76.2 53.34 0)
+      (effects (font (size 1.0 1.0) italic))
+    )
+    
+    ; Hidden properties with different font sizes
+    (property "Footprint" "Resistor_SMD:R_1206_3216Metric" 
+      (at 76.2 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Datasheet" "~" 
+      (at 76.2 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Description" "Resistor 100Ω ±5% 1206 High Power" 
+      (at 76.2 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    
+    (pin "1" (uuid "r2-pin1-font-aaaa-bbbb-cccc-dddddddddddd"))
+    (pin "2" (uuid "r2-pin2-font-eeee-ffff-0000-111111111111"))
+    
+    (instances
+      (project "property_assignments"
+        (path "/"
+          (reference "R2")
+          (unit 1)
+        )
+      )
+    )
+  )
+  
+  ; Example 3: Properties with rotation and justification
+  (symbol 
+    (lib_id "Device:R")
+    (at 101.6 50.8 90)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "rotation-props-9876-5432-1098-765432109876")
+    
+    ; Reference rotated and justified
+    (property "Reference" "R3" 
+      (at 99.06 50.8 90)
+      (effects (font (size 1.27 1.27)) (justify right))
+    )
+    (property "Value" "4.7k" 
+      (at 104.14 50.8 90)
+      (effects (font (size 1.27 1.27)) (justify left))
+    )
+    
+    ; Properties with different justification
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric" 
+      (at 101.6 50.8 90)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Datasheet" "~" 
+      (at 101.6 50.8 90)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Description" "Resistor 4.7kΩ ±1% 0603" 
+      (at 101.6 50.8 90)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    
+    (pin "1" (uuid "r3-pin1-rot-2222-3333-4444-555555555555"))
+    (pin "2" (uuid "r3-pin2-rot-6666-7777-8888-999999999999"))
+    
+    (instances
+      (project "property_assignments"
+        (path "/"
+          (reference "R3")
+          (unit 1)
+        )
+      )
+    )
+  )
+  
+  ; Example 4: Custom properties with various attributes
+  (symbol 
+    (lib_id "Device:R")
+    (at 127 50.8 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "custom-props-def1-2345-6789-abcdef123456")
+    
+    ; Standard visible properties
+    (property "Reference" "R4" 
+      (at 127 48.26 0)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Value" "22k" 
+      (at 127 53.34 0)
+      (effects (font (size 1.27 1.27)))
+    )
+    
+    ; Standard hidden properties
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric" 
+      (at 127 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Datasheet" "~" 
+      (at 127 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Description" "Resistor 22kΩ ±1% 0805" 
+      (at 127 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    
+    ; Custom manufacturer properties
+    (property "Manufacturer" "Yageo" 
+      (at 127 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "MPN" "RC0805FR-0722KL" 
+      (at 127 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Supplier" "Digi-Key" 
+      (at 127 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "SPN" "311-22.0KCRCT-ND" 
+      (at 127 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    
+    ; Technical specifications
+    (property "Tolerance" "±1%" 
+      (at 127 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Power" "0.125W" 
+      (at 127 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Temperature" "-55°C to +155°C" 
+      (at 127 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Voltage" "150V" 
+      (at 127 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    
+    ; Cost and availability
+    (property "Cost" "$0.0125" 
+      (at 127 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Stock" "Available" 
+      (at 127 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "MOQ" "1" 
+      (at 127 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    
+    ; Assembly notes
+    (property "Assembly_Note" "Standard placement" 
+      (at 127 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "DNP_Reason" "" 
+      (at 127 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    
+    (pin "1" (uuid "r4-pin1-custom-3333-4444-5555-666666666666"))
+    (pin "2" (uuid "r4-pin2-custom-7777-8888-9999-aaaaaaaaaaaa"))
+    
+    (instances
+      (project "property_assignments"
+        (path "/"
+          (reference "R4")
+          (unit 1)
+        )
+      )
+    )
+  )
+  
+  ; Example 5: Properties with special characters and Unicode
+  (symbol 
+    (lib_id "Device:R")
+    (at 50.8 76.2 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "unicode-props-fed1-2345-6789-abcdef123456")
+    
+    (property "Reference" "R5" 
+      (at 50.8 73.66 0)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Value" "1MΩ" 
+      (at 50.8 78.74 0)
+      (effects (font (size 1.27 1.27)))
+    )
+    
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric" 
+      (at 50.8 76.2 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Datasheet" "~" 
+      (at 50.8 76.2 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Description" "Resistor 1MΩ ±5% 0805 High Impedance" 
+      (at 50.8 76.2 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    
+    ; Properties with special characters
+    (property "Tolerance" "±5%" 
+      (at 50.8 76.2 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Temperature" "-40°C to +85°C" 
+      (at 50.8 76.2 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Resistance" "1,000,000Ω" 
+      (at 50.8 76.2 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Note" "High-Z input resistor (≥1MΩ)" 
+      (at 50.8 76.2 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    
+    (pin "1" (uuid "r5-pin1-unicode-bbbb-cccc-dddd-eeeeeeeeeeee"))
+    (pin "2" (uuid "r5-pin2-unicode-ffff-0000-1111-222222222222"))
+    
+    (instances
+      (project "property_assignments"
+        (path "/"
+          (reference "R5")
+          (unit 1)
+        )
+      )
+    )
+  )
+  
+  ; Example 6: Properties with visible custom fields
+  (symbol 
+    (lib_id "Device:R")
+    (at 76.2 76.2 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "visible-custom-1111-2222-3333-444444444444")
+    
+    (property "Reference" "R6" 
+      (at 76.2 73.66 0)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Value" "0Ω" 
+      (at 76.2 78.74 0)
+      (effects (font (size 1.27 1.27)))
+    )
+    
+    ; Make footprint visible for assembly reference
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric" 
+      (at 76.2 81.28 0)
+      (effects (font (size 1.0 1.0)) (justify center))
+    )
+    
+    (property "Datasheet" "~" 
+      (at 76.2 76.2 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Description" "Jumper resistor 0Ω 0805" 
+      (at 76.2 76.2 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    
+    ; Visible assembly note
+    (property "Assembly" "DNP Option" 
+      (at 76.2 71.12 0)
+      (effects (font (size 1.0 1.0)) (justify center))
+    )
+    
+    ; Visible manufacturer part number
+    (property "MPN" "RC0805JR-070RL" 
+      (at 76.2 83.82 0)
+      (effects (font (size 0.8 0.8)) (justify center))
+    )
+    
+    (pin "1" (uuid "r6-pin1-visible-4444-5555-6666-777777777777"))
+    (pin "2" (uuid "r6-pin2-visible-8888-9999-aaaa-bbbbbbbbbbbb"))
+    
+    (instances
+      (project "property_assignments"
+        (path "/"
+          (reference "R6")
+          (unit 1)
+        )
+      )
+    )
+  )
+  
+  ; Example 7: Properties with multi-line values
+  (symbol 
+    (lib_id "Device:R")
+    (at 101.6 76.2 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "multiline-props-5555-6666-7777-888888888888")
+    
+    (property "Reference" "R7" 
+      (at 101.6 73.66 0)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Value" "100k" 
+      (at 101.6 78.74 0)
+      (effects (font (size 1.27 1.27)))
+    )
+    
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric" 
+      (at 101.6 76.2 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Datasheet" "~" 
+      (at 101.6 76.2 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    
+    ; Multi-line description
+    (property "Description" "Precision resistor 100kΩ ±0.1% 0805\\nLow temperature coefficient\\nSuitable for precision circuits" 
+      (at 101.6 76.2 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    
+    ; Detailed specifications
+    (property "Specs" "Resistance: 100kΩ\\nTolerance: ±0.1%\\nTCR: ±25ppm/°C\\nPower: 0.125W" 
+      (at 101.6 76.2 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    
+    (pin "1" (uuid "r7-pin1-multiline-cccc-dddd-eeee-ffffffffffff"))
+    (pin "2" (uuid "r7-pin2-multiline-0000-1111-2222-333333333333"))
+    
+    (instances
+      (project "property_assignments"
+        (path "/"
+          (reference "R7")
+          (unit 1)
+        )
+      )
+    )
+  )
+  
+  (sheet_instances
+    (path "/" (page "1"))
+  )
+)

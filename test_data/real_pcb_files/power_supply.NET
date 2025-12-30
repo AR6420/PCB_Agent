@@ -1,0 +1,45 @@
+Added Component: Designator=U1(Package_TO_SOT_THT:TO-220-3_Vertical)
+Add component (AddParameter): Name = "Datasheet"; Value = "http://www.fairchildsemi.com/ds/LM/LM7805.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Footprint"; Value = "Package_TO_SOT_THT:TO-220-3_Vertical"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "LM7805CT"; VariantName = "[No Variations]"
+Added Component: Designator=C1(Capacitor_THT:CP_Radial_D6.3mm_P2.50mm)
+Add component (AddParameter): Name = "Datasheet"; Value = "~"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Footprint"; Value = "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1000uF"; VariantName = "[No Variations]"
+Added Component: Designator=C2(Capacitor_THT:CP_Radial_D5.0mm_P2.00mm)
+Add component (AddParameter): Name = "Datasheet"; Value = "~"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Footprint"; Value = "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100uF"; VariantName = "[No Variations]"
+Added Component: Designator=D1(Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal)
+Add component (AddParameter): Name = "Datasheet"; Value = "http://www.vishay.com/docs/88503/1n4001.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Footprint"; Value = "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "1N4007"; VariantName = "[No Variations]"
+Added Component: Designator=J1(Connector_BarrelJack:BarrelJack_Horizontal)
+Add component (AddParameter): Name = "Datasheet"; Value = "~"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Footprint"; Value = "Connector_BarrelJack:BarrelJack_Horizontal"; VariantName = "[No Variations]"
+Added Component: Designator=J2(Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical)
+Add component (AddParameter): Name = "Datasheet"; Value = "~"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Footprint"; Value = "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"; VariantName = "[No Variations]"
+
+Added Pin To Net: NetName=+12V Pin=J1-1
+Added Pin To Net: NetName=+12V Pin=D1-2
+Added Pin To Net: NetName=+12V Pin=C1-1
+Added Net: Name=+12V
+
+Added Pin To Net: NetName=+12V_FILTERED Pin=D1-1
+Added Pin To Net: NetName=+12V_FILTERED Pin=U1-1
+Added Net: Name=+12V_FILTERED
+
+Added Pin To Net: NetName=+5V Pin=U1-3
+Added Pin To Net: NetName=+5V Pin=C2-1
+Added Pin To Net: NetName=+5V Pin=J2-1
+Added Net: Name=+5V
+
+Added Pin To Net: NetName=GND Pin=J1-2
+Added Pin To Net: NetName=GND Pin=C1-2
+Added Pin To Net: NetName=GND Pin=U1-2
+Added Pin To Net: NetName=GND Pin=C2-2
+Added Pin To Net: NetName=GND Pin=J2-2
+Added Net: Name=GND
+
+Added Class: Name=Power

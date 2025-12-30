@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "@playwright/mcp": "^0.0.32",
+    "axios": "^1.11.0"
+  }
+}

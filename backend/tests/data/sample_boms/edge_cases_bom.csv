@@ -1,0 +1,34 @@
+Reference,Value,Footprint,Quantity,Manufacturer,Part Number,Description,Datasheet
+R1,"10kΩ ±1%",R_0805_2012Metric,1,Yageo,"RC0805FR-0710KL (RoHS)","Resistor SMD 0805, 10kΩ ±1%",https://www.yageo.com/datasheet
+R2,4.7k Ω,R_0805_2012Metric,1,Yageo,RC0805FR-074K7L,Resistor SMD 0805 4.7kΩ,https://www.yageo.com/datasheet
+R3,100 ohm,R_0805_2012Metric,1,Yageo,RC0805FR-07100RL,Resistor SMD 0805 100Ω,https://www.yageo.com/datasheet
+R4,1M,R_0805_2012Metric,1,Yageo,RC0805FR-071ML,Resistor SMD 0805 1MΩ,https://www.yageo.com/datasheet
+R5,0R,R_0805_2012Metric,1,Yageo,RC0805JR-070RL,Resistor SMD 0805 0Ω Jumper,https://www.yageo.com/datasheet
+C1,100nF/50V,C_0805_2012Metric,1,Kemet,C0805C104K5RACTU,Capacitor SMD 0805 100nF/50V,https://content.kemet.com/datasheets
+C2,10µF/25V,C_0805_2012Metric,1,Kemet,C0805C106K8PACTU,Capacitor SMD 0805 10µF/25V,https://content.kemet.com/datasheets
+C3,22 pF,C_0805_2012Metric,1,Kemet,C0805C220J5GACTU,Capacitor SMD 0805 22pF,https://content.kemet.com/datasheets
+C4,1000µF/16V,C_Elec_10x10,1,Panasonic,EEE-1CA102P,Capacitor Electrolytic 1000µF/16V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDF0000/ABA0000C1209.pdf
+L1,10µH ±20%,L_0805_2012Metric,1,Murata,LQM21FN10µH00,Inductor SMD 0805 10µH ±20%,https://www.murata.com/products/inductor
+D1,1N4148W-7-F,D_SOD-123,1,Diodes Inc,1N4148W-7-F,Diode SMD SOD-123 1N4148W-7-F,https://www.diodes.com/assets/Datasheets/ds30086.pdf
+LED1,Red (λ=630nm),LED_0805_2012Metric,1,Kingbright,APT2012EC,LED SMD 0805 Red λ=630nm,https://www.kingbrightusa.com/images/catalog/SPEC/APT2012EC.pdf
+Q1,2N2222 (NPN),Q_SOT-23_BEC,1,ON Semi,MMBT2222ALT1G,Transistor NPN SOT-23 2N2222,https://www.onsemi.com/pub/Collateral/MMBT2222ALT1-D.PDF
+U1,LM358 (Dual Op-Amp),SOIC-8_3.9x4.9mm_P1.27mm,1,Texas Instruments,LM358DR,Op Amp Dual SOIC-8 LM358,https://www.ti.com/lit/ds/symlink/lm358.pdf
+U2,ATmega328P-AU,LQFP-32_7x7mm_P0.8mm,1,Microchip,ATMEGA328P-AU,Microcontroller LQFP-32 ATmega328P-AU,https://ww1.microchip.com/downloads/en/DeviceDoc/ATmega328P-datasheet.pdf
+J1,USB-B (Type-B),USB_B_OST_USB-B1HSxx_Horizontal,1,Amphenol,UE27BE54100,Connector USB-B Type-B,https://www.amphenol-icc.com/media/wysiwyg/files/drawing/ue27be54100.pdf
+SW1,Tactile Switch (6x6mm),SW_SPST_EVQP0,1,Panasonic,EVQ-P0N02B,Switch Tactile SPST 6x6mm,https://industrial.panasonic.com/cdbs/www-data/pdf/ATV0000/ATV0000CE5.pdf
+Y1,16.000MHz ±20ppm,Crystal_SMD_HC49-SD,1,Abracon,ABM8G-16.000MHZ-4Y-T3,Crystal 16MHz SMD ±20ppm,https://abracon.com/Resonators/ABM8G.pdf
+R∞,∞Ω,R_0805_2012Metric,1,Test,TEST-∞,Test Resistor ∞Ω,http://test.com/datasheet
+C∞,∞F,C_0805_2012Metric,1,Test,TEST-∞,Test Capacitor ∞F,http://test.com/datasheet
+"R100","10kΩ""Test""",R_0805_2012Metric,1,Test,"TEST-""QUOTE""",Test Resistor with quotes,http://test.com/datasheet
+R101,10k	Ω,R_0805_2012Metric,1,Test,TEST-TAB,Test Resistor with tab,http://test.com/datasheet
+R102,10k
+Ω,R_0805_2012Metric,1,Test,TEST-NEWLINE,Test Resistor with newline,http://test.com/datasheet
+R103,10k Ω,R_0805_2012Metric,1,Test,TEST-NBSP,Test Resistor with NBSP,http://test.com/datasheet
+R104,Rüstor 10kΩ,R_0805_2012Metric,1,Tëst Mänufäctürëř,TËST-ÜÑIÇØDË,Test Resistor with Unicode,http://tëst.com/datasheet
+C105,Çapacitor 100nF,C_0805_2012Metric,1,测试制造商,测试-电容器,Test Capacitor with Chinese,http://测试.com/datasheet
+U106,IC μController,LQFP-32_7x7mm_P0.8mm,1,Тест,ТЕСТ-МК,Test IC with Cyrillic,http://тест.com/datasheet
+J107,Connector ⚡,USB_B_OST_USB-B1HSxx_Horizontal,1,العربية,اختبار-موصل,Test Connector with Arabic,http://اختبار.com/datasheet
+SW108,Switch 日本語,SW_SPST_EVQP0,1,日本メーカー,テスト-スイッチ,Test Switch with Japanese,http://テスト.com/datasheet
+"",,,,,,,,
+" "," "," ",1," "," "," "," "
+,,,,,,,

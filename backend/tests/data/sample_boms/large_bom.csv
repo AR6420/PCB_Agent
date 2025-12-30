@@ -1,0 +1,125 @@
+Reference,Value,Footprint,Quantity,Manufacturer,Part Number,Description,Datasheet
+R1,10k,R_0805_2012Metric,1,Yageo,RC0805FR-0710KL,Resistor SMD 0805 10kΩ,https://www.yageo.com/datasheet
+R2,4.7k,R_0805_2012Metric,1,Yageo,RC0805FR-074K7L,Resistor SMD 0805 4.7kΩ,https://www.yageo.com/datasheet
+R3,100,R_0805_2012Metric,1,Yageo,RC0805FR-07100RL,Resistor SMD 0805 100Ω,https://www.yageo.com/datasheet
+R4,1M,R_0805_2012Metric,1,Yageo,RC0805FR-071ML,Resistor SMD 0805 1MΩ,https://www.yageo.com/datasheet
+R5,2.2k,R_0805_2012Metric,1,Yageo,RC0805FR-072K2L,Resistor SMD 0805 2.2kΩ,https://www.yageo.com/datasheet
+R6,47k,R_0805_2012Metric,1,Yageo,RC0805FR-0747KL,Resistor SMD 0805 47kΩ,https://www.yageo.com/datasheet
+R7,220,R_0805_2012Metric,1,Yageo,RC0805FR-07220RL,Resistor SMD 0805 220Ω,https://www.yageo.com/datasheet
+R8,10M,R_0805_2012Metric,1,Yageo,RC0805FR-0710ML,Resistor SMD 0805 10MΩ,https://www.yageo.com/datasheet
+R9,3.3k,R_0805_2012Metric,1,Yageo,RC0805FR-073K3L,Resistor SMD 0805 3.3kΩ,https://www.yageo.com/datasheet
+R10,68k,R_0805_2012Metric,1,Yageo,RC0805FR-0768KL,Resistor SMD 0805 68kΩ,https://www.yageo.com/datasheet
+R11,330,R_0805_2012Metric,1,Yageo,RC0805FR-07330RL,Resistor SMD 0805 330Ω,https://www.yageo.com/datasheet
+R12,100k,R_0805_2012Metric,1,Yageo,RC0805FR-07100KL,Resistor SMD 0805 100kΩ,https://www.yageo.com/datasheet
+R13,1k,R_0805_2012Metric,1,Yageo,RC0805FR-071KL,Resistor SMD 0805 1kΩ,https://www.yageo.com/datasheet
+R14,15k,R_0805_2012Metric,1,Yageo,RC0805FR-0715KL,Resistor SMD 0805 15kΩ,https://www.yageo.com/datasheet
+R15,470,R_0805_2012Metric,1,Yageo,RC0805FR-07470RL,Resistor SMD 0805 470Ω,https://www.yageo.com/datasheet
+R16,22k,R_0805_2012Metric,1,Yageo,RC0805FR-0722KL,Resistor SMD 0805 22kΩ,https://www.yageo.com/datasheet
+R17,680,R_0805_2012Metric,1,Yageo,RC0805FR-07680RL,Resistor SMD 0805 680Ω,https://www.yageo.com/datasheet
+R18,33k,R_0805_2012Metric,1,Yageo,RC0805FR-0733KL,Resistor SMD 0805 33kΩ,https://www.yageo.com/datasheet
+R19,820,R_0805_2012Metric,1,Yageo,RC0805FR-07820RL,Resistor SMD 0805 820Ω,https://www.yageo.com/datasheet
+R20,56k,R_0805_2012Metric,1,Yageo,RC0805FR-0756KL,Resistor SMD 0805 56kΩ,https://www.yageo.com/datasheet
+C1,100n,C_0805_2012Metric,1,Kemet,C0805C104K5RACTU,Capacitor SMD 0805 100nF,https://content.kemet.com/datasheets
+C2,10u,C_0805_2012Metric,1,Kemet,C0805C106K8PACTU,Capacitor SMD 0805 10µF,https://content.kemet.com/datasheets
+C3,22p,C_0805_2012Metric,1,Kemet,C0805C220J5GACTU,Capacitor SMD 0805 22pF,https://content.kemet.com/datasheets
+C4,1u,C_0805_2012Metric,1,Kemet,C0805C105K5RACTU,Capacitor SMD 0805 1µF,https://content.kemet.com/datasheets
+C5,47n,C_0805_2012Metric,1,Kemet,C0805C473K5RACTU,Capacitor SMD 0805 47nF,https://content.kemet.com/datasheets
+C6,4.7u,C_0805_2012Metric,1,Kemet,C0805C475K5RACTU,Capacitor SMD 0805 4.7µF,https://content.kemet.com/datasheets
+C7,10p,C_0805_2012Metric,1,Kemet,C0805C100J5GACTU,Capacitor SMD 0805 10pF,https://content.kemet.com/datasheets
+C8,2.2u,C_0805_2012Metric,1,Kemet,C0805C225K5RACTU,Capacitor SMD 0805 2.2µF,https://content.kemet.com/datasheets
+C9,220n,C_0805_2012Metric,1,Kemet,C0805C224K5RACTU,Capacitor SMD 0805 220nF,https://content.kemet.com/datasheets
+C10,33u,C_0805_2012Metric,1,Kemet,C0805C336K5RACTU,Capacitor SMD 0805 33µF,https://content.kemet.com/datasheets
+C11,33p,C_0805_2012Metric,1,Kemet,C0805C330J5GACTU,Capacitor SMD 0805 33pF,https://content.kemet.com/datasheets
+C12,68u,C_0805_2012Metric,1,Kemet,C0805C686K5RACTU,Capacitor SMD 0805 68µF,https://content.kemet.com/datasheets
+C13,15p,C_0805_2012Metric,1,Kemet,C0805C150J5GACTU,Capacitor SMD 0805 15pF,https://content.kemet.com/datasheets
+C14,22u,C_0805_2012Metric,1,Kemet,C0805C226K5RACTU,Capacitor SMD 0805 22µF,https://content.kemet.com/datasheets
+C15,330n,C_0805_2012Metric,1,Kemet,C0805C334K5RACTU,Capacitor SMD 0805 330nF,https://content.kemet.com/datasheets
+C16,100u,C_0805_2012Metric,1,Kemet,C0805C107K5RACTU,Capacitor SMD 0805 100µF,https://content.kemet.com/datasheets
+C17,68p,C_0805_2012Metric,1,Kemet,C0805C680J5GACTU,Capacitor SMD 0805 68pF,https://content.kemet.com/datasheets
+C18,150u,C_0805_2012Metric,1,Kemet,C0805C157K5RACTU,Capacitor SMD 0805 150µF,https://content.kemet.com/datasheets
+C19,470n,C_0805_2012Metric,1,Kemet,C0805C474K5RACTU,Capacitor SMD 0805 470nF,https://content.kemet.com/datasheets
+C20,220u,C_0805_2012Metric,1,Kemet,C0805C227K5RACTU,Capacitor SMD 0805 220µF,https://content.kemet.com/datasheets
+L1,10u,L_0805_2012Metric,1,Murata,LQM21FN10µH00,Inductor SMD 0805 10µH,https://www.murata.com/products/inductor
+L2,22u,L_0805_2012Metric,1,Murata,LQM21FN22µH00,Inductor SMD 0805 22µH,https://www.murata.com/products/inductor
+L3,47u,L_0805_2012Metric,1,Murata,LQM21FN47µH00,Inductor SMD 0805 47µH,https://www.murata.com/products/inductor
+L4,100u,L_0805_2012Metric,1,Murata,LQM21FN100µH00,Inductor SMD 0805 100µH,https://www.murata.com/products/inductor
+L5,220u,L_0805_2012Metric,1,Murata,LQM21FN220µH00,Inductor SMD 0805 220µH,https://www.murata.com/products/inductor
+L6,470u,L_0805_2012Metric,1,Murata,LQM21FN470µH00,Inductor SMD 0805 470µH,https://www.murata.com/products/inductor
+L7,1m,L_0805_2012Metric,1,Murata,LQM21FN1m0H00,Inductor SMD 0805 1mH,https://www.murata.com/products/inductor
+L8,2.2m,L_0805_2012Metric,1,Murata,LQM21FN2m2H00,Inductor SMD 0805 2.2mH,https://www.murata.com/products/inductor
+L9,4.7m,L_0805_2012Metric,1,Murata,LQM21FN4m7H00,Inductor SMD 0805 4.7mH,https://www.murata.com/products/inductor
+L10,10m,L_0805_2012Metric,1,Murata,LQM21FN10mH00,Inductor SMD 0805 10mH,https://www.murata.com/products/inductor
+D1,1N4148,D_SOD-123,1,Diodes Inc,1N4148W-7-F,Diode SMD SOD-123,https://www.diodes.com/assets/Datasheets/ds30086.pdf
+D2,1N4148,D_SOD-123,1,Diodes Inc,1N4148W-7-F,Diode SMD SOD-123,https://www.diodes.com/assets/Datasheets/ds30086.pdf
+D3,1N4148,D_SOD-123,1,Diodes Inc,1N4148W-7-F,Diode SMD SOD-123,https://www.diodes.com/assets/Datasheets/ds30086.pdf
+D4,1N4148,D_SOD-123,1,Diodes Inc,1N4148W-7-F,Diode SMD SOD-123,https://www.diodes.com/assets/Datasheets/ds30086.pdf
+D5,1N4148,D_SOD-123,1,Diodes Inc,1N4148W-7-F,Diode SMD SOD-123,https://www.diodes.com/assets/Datasheets/ds30086.pdf
+D6,1N5819,D_SMA,1,Diodes Inc,1N5819HW-7-F,Diode Schottky SMA,https://www.diodes.com/assets/Datasheets/ds23001.pdf
+D7,1N5819,D_SMA,1,Diodes Inc,1N5819HW-7-F,Diode Schottky SMA,https://www.diodes.com/assets/Datasheets/ds23001.pdf
+D8,1N5819,D_SMA,1,Diodes Inc,1N5819HW-7-F,Diode Schottky SMA,https://www.diodes.com/assets/Datasheets/ds23001.pdf
+D9,1N5819,D_SMA,1,Diodes Inc,1N5819HW-7-F,Diode Schottky SMA,https://www.diodes.com/assets/Datasheets/ds23001.pdf
+D10,1N5819,D_SMA,1,Diodes Inc,1N5819HW-7-F,Diode Schottky SMA,https://www.diodes.com/assets/Datasheets/ds23001.pdf
+LED1,Red,LED_0805_2012Metric,1,Kingbright,APT2012EC,LED SMD 0805 Red,https://www.kingbrightusa.com/images/catalog/SPEC/APT2012EC.pdf
+LED2,Green,LED_0805_2012Metric,1,Kingbright,APT2012SGC,LED SMD 0805 Green,https://www.kingbrightusa.com/images/catalog/SPEC/APT2012SGC.pdf
+LED3,Blue,LED_0805_2012Metric,1,Kingbright,APT2012QBC/D,LED SMD 0805 Blue,https://www.kingbrightusa.com/images/catalog/SPEC/APT2012QBC.pdf
+LED4,Yellow,LED_0805_2012Metric,1,Kingbright,APT2012YC,LED SMD 0805 Yellow,https://www.kingbrightusa.com/images/catalog/SPEC/APT2012YC.pdf
+LED5,White,LED_0805_2012Metric,1,Kingbright,APT2012ZGC,LED SMD 0805 White,https://www.kingbrightusa.com/images/catalog/SPEC/APT2012ZGC.pdf
+Q1,2N2222,Q_SOT-23_BEC,1,ON Semi,MMBT2222ALT1G,Transistor NPN SOT-23,https://www.onsemi.com/pub/Collateral/MMBT2222ALT1-D.PDF
+Q2,2N7002,Q_SOT-23_GSD,1,ON Semi,2N7002LT1G,Transistor NMOS SOT-23,https://www.onsemi.com/pub/Collateral/2N7002LT1-D.PDF
+Q3,BC857,Q_SOT-23_BEC,1,ON Semi,BC857BLT1G,Transistor PNP SOT-23,https://www.onsemi.com/pub/Collateral/BC857BLT1-D.PDF
+Q4,2N3904,Q_SOT-23_BEC,1,ON Semi,MMBT3904LT1G,Transistor NPN SOT-23,https://www.onsemi.com/pub/Collateral/MMBT3904LT1-D.PDF
+Q5,2N3906,Q_SOT-23_BEC,1,ON Semi,MMBT3906LT1G,Transistor PNP SOT-23,https://www.onsemi.com/pub/Collateral/MMBT3906LT1-D.PDF
+U1,LM358,SOIC-8_3.9x4.9mm_P1.27mm,1,Texas Instruments,LM358DR,Op Amp Dual SOIC-8,https://www.ti.com/lit/ds/symlink/lm358.pdf
+U2,74HC04,SOIC-14_3.9x8.7mm_P1.27mm,1,Texas Instruments,SN74HC04DR,Hex Inverter SOIC-14,https://www.ti.com/lit/ds/symlink/sn74hc04.pdf
+U3,LM324,SOIC-14_3.9x8.7mm_P1.27mm,1,Texas Instruments,LM324DR,Op Amp Quad SOIC-14,https://www.ti.com/lit/ds/symlink/lm324.pdf
+U4,74HC74,SOIC-14_3.9x8.7mm_P1.27mm,1,Texas Instruments,SN74HC74DR,Flip-Flop Dual D-Type SOIC-14,https://www.ti.com/lit/ds/symlink/sn74hc74.pdf
+U5,74HC08,SOIC-14_3.9x8.7mm_P1.27mm,1,Texas Instruments,SN74HC08DR,AND Gate Quad 2-Input SOIC-14,https://www.ti.com/lit/ds/symlink/sn74hc08.pdf
+U6,ATmega328P,LQFP-32_7x7mm_P0.8mm,1,Microchip,ATMEGA328P-AU,Microcontroller LQFP-32,https://ww1.microchip.com/downloads/en/DeviceDoc/ATmega328P-datasheet.pdf
+U7,LM1117-3.3,SOT-223,1,Texas Instruments,LM1117MP-3.3,Voltage Regulator SOT-223,https://www.ti.com/lit/ds/symlink/lm1117.pdf
+U8,LM1117-5.0,SOT-223,1,Texas Instruments,LM1117MP-5.0,Voltage Regulator SOT-223,https://www.ti.com/lit/ds/symlink/lm1117.pdf
+U9,LM7805,TO-220,1,Texas Instruments,LM7805CT,Voltage Regulator TO-220,https://www.ti.com/lit/ds/symlink/lm7805.pdf
+U10,LM7812,TO-220,1,Texas Instruments,LM7812CT,Voltage Regulator TO-220,https://www.ti.com/lit/ds/symlink/lm7812.pdf
+J1,USB-B,USB_B_OST_USB-B1HSxx_Horizontal,1,Amphenol,UE27BE54100,Connector USB-B,https://www.amphenol-icc.com/media/wysiwyg/files/drawing/ue27be54100.pdf
+J2,Pin Header 2x3,PinHeader_2x03_P2.54mm_Vertical,1,Samtec,TSW-103-07-T-D,Connector Header 2x3,https://www.samtec.com/documents/webfiles/pdf/TSW_TH.PDF
+J3,Pin Header 1x2,PinHeader_1x02_P2.54mm_Vertical,1,Samtec,TSW-102-07-T-S,Connector Header 1x2,https://www.samtec.com/documents/webfiles/pdf/TSW_TH.PDF
+J4,Pin Header 1x3,PinHeader_1x03_P2.54mm_Vertical,1,Samtec,TSW-103-07-T-S,Connector Header 1x3,https://www.samtec.com/documents/webfiles/pdf/TSW_TH.PDF
+J5,Pin Header 1x4,PinHeader_1x04_P2.54mm_Vertical,1,Samtec,TSW-104-07-T-S,Connector Header 1x4,https://www.samtec.com/documents/webfiles/pdf/TSW_TH.PDF
+J6,Screw Terminal 2pin,TerminalBlock_bornier-2_P5.08mm,1,Phoenix Contact,1725656,Terminal Block 2-pin,https://www.phoenixcontact.com/online/portal/us?uri=pxc-oc-itemdetail:pid=1725656
+J7,Screw Terminal 3pin,TerminalBlock_bornier-3_P5.08mm,1,Phoenix Contact,1725669,Terminal Block 3-pin,https://www.phoenixcontact.com/online/portal/us?uri=pxc-oc-itemdetail:pid=1725669
+J8,DC Jack,BarrelJack_Horizontal,1,CUI,PJ-102A,DC Power Jack,https://www.cuidevices.com/product/resource/pj-102a.pdf
+J9,RJ45,RJ45_Amphenol_54602-x08_Horizontal,1,Amphenol,54602-908LF,Connector RJ45,https://www.amphenol-icc.com/media/wysiwyg/files/drawing/54602.pdf
+J10,DB9,DSUB-9_Male_Horizontal_P2.77x2.84mm_EdgePinOffset7.70mm_Housed_MountingHolesOffset9.12mm,1,Amphenol,L717SDB09PA4CH4F,Connector DB9 Male,https://www.amphenol-icc.com/media/wysiwyg/files/drawing/l717sdb09pa4ch4f.pdf
+SW1,Tactile Switch,SW_SPST_EVQP0,1,Panasonic,EVQ-P0N02B,Switch Tactile SPST,https://industrial.panasonic.com/cdbs/www-data/pdf/ATV0000/ATV0000CE5.pdf
+SW2,DIP Switch 4pos,SW_DIP_SPSTx04_Slide_9.78x12.34mm_W7.62mm_P2.54mm,1,CTS,206-4,Switch DIP 4-position,https://www.ctscorp.com/wp-content/uploads/206.pdf
+SW3,Toggle Switch,SW_SPDT_PCM12,1,CK,PCM12SMTR,Switch Toggle SPDT,https://www.ckswitches.com/media/1422/pcm.pdf
+SW4,Rotary Switch,SW_Rotary_1x12_T1,1,CK,A12505RNZQ,Switch Rotary 1x12,https://www.ckswitches.com/media/1313/a12505rnzq.pdf
+SW5,Slide Switch,SW_SPDT_PCM22,1,CK,PCM22SMTR,Switch Slide SPDT,https://www.ckswitches.com/media/1439/pcm22.pdf
+K1,Relay SPDT,Relay_SPDT_FTR-B3,1,Fujitsu,FTR-B3CA012Z,Relay SPDT 12V,https://www.fujitsu.com/global/documents/products/devices/electronic-components/relays/signal-relays/ftr-b3/ftr-b3.pdf
+K2,Relay DPDT,Relay_DPDT_FTR-B4,1,Fujitsu,FTR-B4CA012Z,Relay DPDT 12V,https://www.fujitsu.com/global/documents/products/devices/electronic-components/relays/signal-relays/ftr-b4/ftr-b4.pdf
+K3,Relay SPDT,Relay_SPDT_FTR-B3,1,Fujitsu,FTR-B3CA005Z,Relay SPDT 5V,https://www.fujitsu.com/global/documents/products/devices/electronic-components/relays/signal-relays/ftr-b3/ftr-b3.pdf
+K4,Relay DPDT,Relay_DPDT_FTR-B4,1,Fujitsu,FTR-B4CA005Z,Relay DPDT 5V,https://www.fujitsu.com/global/documents/products/devices/electronic-components/relays/signal-relays/ftr-b4/ftr-b4.pdf
+K5,Relay SPDT,Relay_SPDT_FTR-B3,1,Fujitsu,FTR-B3CA024Z,Relay SPDT 24V,https://www.fujitsu.com/global/documents/products/devices/electronic-components/relays/signal-relays/ftr-b3/ftr-b3.pdf
+F1,Fuse 1A,Fuse_1206_3216Metric,1,Littelfuse,0466001.NR,Fuse SMD 1206 1A,https://www.littelfuse.com/~/media/electronics/datasheets/fuses/littelfuse_fuse_466_datasheet.pdf
+F2,Fuse 2A,Fuse_1206_3216Metric,1,Littelfuse,0466002.NR,Fuse SMD 1206 2A,https://www.littelfuse.com/~/media/electronics/datasheets/fuses/littelfuse_fuse_466_datasheet.pdf
+F3,Fuse 3A,Fuse_1206_3216Metric,1,Littelfuse,0466003.NR,Fuse SMD 1206 3A,https://www.littelfuse.com/~/media/electronics/datasheets/fuses/littelfuse_fuse_466_datasheet.pdf
+F4,Fuse 5A,Fuse_1206_3216Metric,1,Littelfuse,0466005.NR,Fuse SMD 1206 5A,https://www.littelfuse.com/~/media/electronics/datasheets/fuses/littelfuse_fuse_466_datasheet.pdf
+F5,Fuse 10A,Fuse_1206_3216Metric,1,Littelfuse,0466010.NR,Fuse SMD 1206 10A,https://www.littelfuse.com/~/media/electronics/datasheets/fuses/littelfuse_fuse_466_datasheet.pdf
+Y1,16MHz,Crystal_SMD_HC49-SD,1,Abracon,ABM8G-16.000MHZ-4Y-T3,Crystal 16MHz SMD,https://abracon.com/Resonators/ABM8G.pdf
+Y2,8MHz,Crystal_SMD_HC49-SD,1,Abracon,ABM8G-8.000MHZ-4Y-T3,Crystal 8MHz SMD,https://abracon.com/Resonators/ABM8G.pdf
+Y3,32.768kHz,Crystal_SMD_3215,1,Abracon,ABS25-32.768KHZ-T,Crystal 32.768kHz SMD,https://abracon.com/Resonators/ABS25.pdf
+Y4,20MHz,Crystal_SMD_HC49-SD,1,Abracon,ABM8G-20.000MHZ-4Y-T3,Crystal 20MHz SMD,https://abracon.com/Resonators/ABM8G.pdf
+Y5,12MHz,Crystal_SMD_HC49-SD,1,Abracon,ABM8G-12.000MHZ-4Y-T3,Crystal 12MHz SMD,https://abracon.com/Resonators/ABM8G.pdf
+TP1,Test Point,TestPoint_Pad_D1.0mm,1,Keystone,5000,Test Point PCB Mount,https://www.keyelco.com/userAssets/file/M65p48.pdf
+TP2,Test Point,TestPoint_Pad_D1.0mm,1,Keystone,5000,Test Point PCB Mount,https://www.keyelco.com/userAssets/file/M65p48.pdf
+TP3,Test Point,TestPoint_Pad_D1.0mm,1,Keystone,5000,Test Point PCB Mount,https://www.keyelco.com/userAssets/file/M65p48.pdf
+TP4,Test Point,TestPoint_Pad_D1.0mm,1,Keystone,5000,Test Point PCB Mount,https://www.keyelco.com/userAssets/file/M65p48.pdf
+TP5,Test Point,TestPoint_Pad_D1.0mm,1,Keystone,5000,Test Point PCB Mount,https://www.keyelco.com/userAssets/file/M65p48.pdf
+TP6,Test Point,TestPoint_Pad_D1.0mm,1,Keystone,5000,Test Point PCB Mount,https://www.keyelco.com/userAssets/file/M65p48.pdf
+TP7,Test Point,TestPoint_Pad_D1.0mm,1,Keystone,5000,Test Point PCB Mount,https://www.keyelco.com/userAssets/file/M65p48.pdf
+TP8,Test Point,TestPoint_Pad_D1.0mm,1,Keystone,5000,Test Point PCB Mount,https://www.keyelco.com/userAssets/file/M65p48.pdf
+TP9,Test Point,TestPoint_Pad_D1.0mm,1,Keystone,5000,Test Point PCB Mount,https://www.keyelco.com/userAssets/file/M65p48.pdf
+TP10,Test Point,TestPoint_Pad_D1.0mm,1,Keystone,5000,Test Point PCB Mount,https://www.keyelco.com/userAssets/file/M65p48.pdf
+H1,Mounting Hole,MountingHole_3.2mm_M3,4,,,Mounting Hole M3,
+H2,Mounting Hole,MountingHole_3.2mm_M3,4,,,Mounting Hole M3,
+H3,Mounting Hole,MountingHole_3.2mm_M3,4,,,Mounting Hole M3,
+H4,Mounting Hole,MountingHole_3.2mm_M3,4,,,Mounting Hole M3,

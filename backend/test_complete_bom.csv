@@ -1,0 +1,12 @@
+Reference,Value,Footprint,Description,Quantity,Manufacturer
+R1,1K,Resistor_SMD:R_0805_2012Metric,Pull-up resistor,2,Yageo
+R2,220R,Resistor_SMD:R_0805_2012Metric,Current limiting resistor,3,Vishay
+C1,100nF,Capacitor_SMD:C_0805_2012Metric,Decoupling capacitor,2,Murata
+C2,10uF,Capacitor_SMD:C_1206_3216Metric,Power supply capacitor,1,TDK
+L1,10uH,Inductor_SMD:L_0805_2012Metric,Filter inductor,1,Coilcraft
+D1,Red LED,LED_SMD:LED_0805_2012Metric,Status LED,1,Osram
+D2,1N4148,Diode_SMD:D_SOD-123,Switching diode,2,Fairchild
+Q1,2N2222,Package_TO_SOT_SMD:SOT-23,NPN transistor,1,ON Semi
+U1,LM741,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,Op-amp,1,TI
+SW1,Tactile,Button_Switch_SMD:SW_SPST_CK_RS282G05A3,Reset switch,1,C&K
+J1,USB-C,Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12,USB connector,1,HRO

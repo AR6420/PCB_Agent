@@ -1,0 +1,227 @@
+.component-description-box {
+  background: #2d2d2d;
+  border: 1px solid #444;
+  border-radius: 8px;
+  padding: 16px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  max-height: 400px;
+  overflow-y: auto;
+  min-width: 280px;
+}
+
+.component-description-box.empty {
+  background: #2a2a2a;
+  border: 1px dashed #555;
+}
+
+.description-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #444;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.description-content {
+  color: #e0e0e0;
+}
+
+.empty-message {
+  color: #888;
+  font-style: italic;
+  text-align: center;
+  margin: 20px 0;
+}
+
+.description-section {
+  margin-bottom: 16px;
+}
+
+.description-section:last-child {
+  margin-bottom: 0;
+}
+
+.description-section h4 {
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+  margin: 0 0 8px 0;
+  padding: 4px 0;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.info-grid {
+  display: grid;
+  gap: 6px;
+}
+
+.info-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4px 0;
+  font-size: 12px;
+}
+
+.info-label {
+  color: #bbb;
+  font-weight: 500;
+  min-width: 80px;
+}
+
+.info-value {
+  color: #ffffff;
+  font-weight: 600;
+  text-align: right;
+  font-family: 'Courier New', monospace;
+}
+
+/* Badges and special styling */
+.type-badge {
+  background: #3b82f6;
+  color: white;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 10px;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.coordinate {
+  color: #10b981;
+  font-weight: 700;
+}
+
+.rotation {
+  color: #f59e0b;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-weight: 700;
+}
+
+.layer-badge {
+  background: #8b5cf6;
+  color: white;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.priority-badge {
+  background: #ef4444;
+  color: white;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+/* Pins container */
+.pins-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 8px;
+}
+
+.pin-item {
+  background: #3a3a3a;
+  border: 1px solid #555;
+  border-radius: 4px;
+  padding: 4px 6px;
+  font-size: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 50px;
+}
+
+.pin-number, .pin-id {
+  color: #ffffff;
+  font-weight: 700;
+  font-family: 'Courier New', monospace;
+}
+
+.pin-details {
+  color: #bbb;
+  font-size: 9px;
+  margin-top: 2px;
+}
+
+.pin-net {
+  color: #10b981;
+  font-weight: 600;
+  display: block;
+  margin-top: 1px;
+}
+
+.more-pins {
+  background: #4a4a4a;
+  color: #888;
+  font-style: italic;
+  justify-content: center;
+  border: 1px dashed #666;
+}
+
+/* Scrollbar styling */
+.component-description-box::-webkit-scrollbar {
+  width: 6px;
+}
+
+.component-description-box::-webkit-scrollbar-track {
+  background: #3a3a3a;
+  border-radius: 3px;
+}
+
+.component-description-box::-webkit-scrollbar-thumb {
+  background: #666;
+  border-radius: 3px;
+}
+
+.component-description-box::-webkit-scrollbar-thumb:hover {
+  background: #777;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .component-description-box {
+    min-width: 250px;
+    max-height: 300px;
+  }
+  
+  .info-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+  }
+  
+  .info-value {
+    text-align: left;
+  }
+}
+
+/* Animation for updates */
+.info-value {
+  transition: color 0.2s ease;
+}
+
+.info-value.updated {
+  color: #10b981;
+  animation: highlight 0.5s ease;
+}
+
+@keyframes highlight {
+  0% { background-color: rgba(16, 185, 129, 0.2); }
+  100% { background-color: transparent; }
+}

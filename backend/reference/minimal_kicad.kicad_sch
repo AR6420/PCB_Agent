@@ -1,0 +1,131 @@
+(kicad_sch (version 20230121) (generator "KiCad")
+
+  (uuid "a1b2c3d4-e5f6-7890-abcd-ef0123456789")
+
+  (paper "A4")
+
+  (lib_symbols
+  )
+
+  (title_block
+    (title "Minimal Reference Schematic")
+    (date "2024-01-15")
+    (rev "1.0")
+    (company "Reference Design")
+  )
+
+  (sheet_instances
+    (path "/" (page "1"))
+  )
+
+  (symbol (lib_id "Device:R") (at 25.4 50.8 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
+    (uuid "12345678-1234-5678-9abc-123456789012")
+    (property "Reference" "R1"
+      (at 23.81 50.8 0)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Value" "10k"
+      (at 27.94 50.8 0)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+      (at 25.4 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Datasheet" "~"
+      (at 25.4 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Description" "Resistor 10kΩ"
+      (at 25.4 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (pin "1" (uuid "11111111-1111-1111-1111-111111111111"))
+    (pin "2" (uuid "22222222-2222-2222-2222-222222222222"))
+    (instances
+      (project "reference_schematic"
+        (path "/a1b2c3d4-e5f6-7890-abcd-ef0123456789"
+          (reference "R1") (unit 1)
+        )
+      )
+    )
+  )
+
+  (symbol (lib_id "Device:C") (at 50.8 50.8 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
+    (uuid "23456789-2345-6789-abcd-234567890123")
+    (property "Reference" "C1"
+      (at 49.21 50.8 0)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Value" "100nF"
+      (at 53.34 50.8 0)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+      (at 50.8 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Datasheet" "~"
+      (at 50.8 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Description" "Capacitor 100nF"
+      (at 50.8 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (pin "1" (uuid "33333333-3333-3333-3333-333333333333"))
+    (pin "2" (uuid "44444444-4444-4444-4444-444444444444"))
+    (instances
+      (project "reference_schematic"
+        (path "/a1b2c3d4-e5f6-7890-abcd-ef0123456789"
+          (reference "C1") (unit 1)
+        )
+      )
+    )
+  )
+
+  (symbol (lib_id "MCU_Module:Arduino_UNO_R3") (at 76.2 50.8 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
+    (uuid "34567890-3456-7890-abcd-345678901234")
+    (property "Reference" "U1"
+      (at 74.61 50.8 0)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Value" "ATmega328P"
+      (at 78.74 50.8 0)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Footprint" "Package_DIP:DIP-28_W7.62mm"
+      (at 76.2 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Datasheet" "https://www.microchip.com/en-us/product/ATmega328P"
+      (at 76.2 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Description" "8-bit microcontroller"
+      (at 76.2 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Manufacturer" "Microchip"
+      (at 76.2 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "MPN" "ATMEGA328P-PU"
+      (at 76.2 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (pin "1" (uuid "55555555-5555-5555-5555-555555555555"))
+    (pin "2" (uuid "66666666-6666-6666-6666-666666666666"))
+    (instances
+      (project "reference_schematic"
+        (path "/a1b2c3d4-e5f6-7890-abcd-ef0123456789"
+          (reference "U1") (unit 1)
+        )
+      )
+    )
+  )
+
+)

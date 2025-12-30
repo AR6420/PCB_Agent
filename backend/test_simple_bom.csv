@@ -1,0 +1,3 @@
+Reference,Value,Footprint,Description
+R1,220R,Resistor_SMD:R_0805_2012Metric,Current limiting resistor
+Q1,2N2222,Package_TO_SOT_SMD:SOT-23,NPN Transistor

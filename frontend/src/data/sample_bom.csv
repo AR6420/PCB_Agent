@@ -1,0 +1,34 @@
+Reference,Value,Footprint,Quantity,Manufacturer,MPN,Description,Datasheet
+R1,10K,Resistor_SMD:R_0805_2012Metric,1,Yageo,RC0805FR-0710KL,10kΩ ±1% 0.125W Chip Resistor 0805,https://www.yageo.com/documents/recent/PYu-RC_Group_51_RoHS_L_11.pdf
+R2,1K,Resistor_SMD:R_0805_2012Metric,1,Vishay,CRCW08051K00FKEA,1kΩ ±1% 0.125W Chip Resistor 0805,https://www.vishay.com/docs/20035/dcrcwe3.pdf
+R3,4.7K,Resistor_SMD:R_0603_1608Metric,2,Panasonic,ERJ-3EKF4701V,4.7kΩ ±1% 0.1W Chip Resistor 0603,https://industrial.panasonic.com/content/data/SC/ds/ds7/ERJ3EKF_EG_EKR_EGR.pdf
+R4,47K,Resistor_SMD:R_0805_2012Metric,1,Bourns,CR0805-FX-4702ELF,47kΩ ±1% 0.125W Chip Resistor 0805,https://www.bourns.com/docs/Product-Datasheets/CHipResistor.pdf
+R5,100,Resistor_SMD:R_1206_3216Metric,1,KOA Speer,RK73H2ATTD1000F,100Ω ±1% 0.25W Chip Resistor 1206,https://www.koaspeer.com/pdfs/RK73H.pdf
+C1,100nF,Capacitor_SMD:C_0805_2012Metric,2,Murata,GRM21BR71H104KA01L,100nF ±10% 50V X7R Ceramic Capacitor 0805,https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM21BR71H104KA01-01.pdf
+C2,10uF,Capacitor_SMD:C_1206_3216Metric,1,TDK,C3216X7R1E106K160AB,10µF ±10% 25V X7R Ceramic Capacitor 1206,https://product.tdk.com/info/en/catalog/datasheets/mlcc_commercial_general_en.pdf
+C3,22pF,Capacitor_SMD:C_0603_1608Metric,2,Kemet,C0603C220J5GACTU,22pF ±5% 50V C0G Ceramic Capacitor 0603,https://content.kemet.com/datasheets/KEM_C1002_X7R_SMD.pdf
+C4,1uF,Capacitor_SMD:C_0805_2012Metric,1,Samsung,CL21B105KAFNNNE,1µF ±10% 25V X7R Ceramic Capacitor 0805,https://www.samsungsem.com/kr/support/product-search/mlcc/CL21B105KAFNNNE.jsp
+C5,470nF,Capacitor_SMD:C_0603_1608Metric,1,AVX,06035C474KAT2A,470nF ±10% 50V X7R Ceramic Capacitor 0603,https://datasheets.kyocera-avx.com/cx5r.pdf
+L1,10uH,Inductor_SMD:L_1210_3225Metric,1,Coilcraft,XAL1210-103MEB,10µH ±20% 4.3A Power Inductor 1210,https://www.coilcraft.com/pdfs/xal1210.pdf
+L2,47uH,Inductor_SMD:L_0805_2012Metric,1,Murata,LQM2HPN470MJ0L,47µH ±20% 0.1A Chip Inductor 0805,https://www.murata.com/~/media/webrenewal/support/library/catalog/products/inductor/chip/c39e.ashx
+D1,1N4148,Diode_SMD:D_SOD-123,2,ON Semiconductor,1N4148WT1G,100V 150mA Fast Switching Diode SOD-123,https://www.onsemi.com/pdf/datasheet/1n4148wt1-d.pdf
+D2,Schottky,Diode_SMD:D_SMA,1,Vishay,SS14-E3/61T,40V 1A Schottky Rectifier SMA,https://www.vishay.com/docs/88746/ss12.pdf
+LED1,Red,LED_SMD:LED_0805_2012Metric,1,Kingbright,APT2012EC,Red LED 2.0V 20mA 0805,https://www.kingbrightusa.com/images/catalog/SPEC/APT2012EC.pdf
+LED2,Green,LED_SMD:LED_0603_1608Metric,1,OSRAM,LG R971-KN-1,Green LED 2.1V 20mA 0603,https://dammedia.osram.info/media/resource/hires/osram-dam-2493857/LG%20R971.pdf
+U1,ATmega328P-AU,Package_QFP:TQFP-32_7x7mm_P0.8mm,1,Microchip,ATMEGA328P-AU,8-bit AVR Microcontroller 32-TQFP,https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-7810-Automotive-Microcontrollers-ATmega328P_Datasheet.pdf
+U2,LM358,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,1,Texas Instruments,LM358DR,Dual Operational Amplifier SOIC-8,https://www.ti.com/lit/ds/symlink/lm358.pdf
+U3,74HC595,Package_SO:SOIC-16_3.9x9.9mm_P1.27mm,1,Nexperia,74HC595D,8-bit Serial-in Parallel-out Shift Register SOIC-16,https://assets.nexperia.com/documents/data-sheet/74HC_HCT595.pdf
+U4,AMS1117-3.3,Package_SO:SOT-223-3_TabPin2,1,Advanced Monolithic Systems,AMS1117-3.3,1A Low Dropout Linear Regulator SOT-223,https://www.advanced-monolithic.com/pdf/ds1117.pdf
+U5,ESP32-WROOM-32,RF_Module:ESP32-WROOM-32,1,Espressif,ESP32-WROOM-32D,WiFi + Bluetooth Module,https://www.espressif.com/sites/default/files/documentation/esp32-wroom-32d_esp32-wroom-32u_datasheet_en.pdf
+Q1,2N2222A,Package_TO_SOT_SMD:SOT-23,1,ON Semiconductor,MMBT2222ALT1G,NPN General Purpose Transistor SOT-23,https://www.onsemi.com/pdf/datasheet/mmbt2222alt1-d.pdf
+Q2,BSS138,Package_TO_SOT_SMD:SOT-23,2,Fairchild,BSS138,N-Channel Enhancement Mode MOSFET SOT-23,https://www.onsemi.com/pdf/datasheet/bss138-d.pdf
+J1,USB_B_Micro,Connector_USB:USB_Micro-B_Molex_47346-0001,1,Molex,47346-0001,Micro USB Type B Connector,https://www.molex.com/pdm_docs/sd/473460001_sd.pdf
+J2,CONN_01X04,Connector_PinHeader:PinHeader_1x04_P2.54mm_Vertical,1,Sullins,PREC004SAAN-RC,4-pin 0.1 inch Header,https://www.sullins.com/products/board-to-board-connectors/pin-headers
+J3,BARREL_JACK,Connector_BarrelJack:BarrelJack_Horizontal,1,CUI Devices,PJ-102AH,DC Power Jack 2.1mm,https://www.cuidevices.com/product/resource/pj-102ah.pdf
+J4,ICSP,Connector_PinHeader:PinHeader_2x03_P2.54mm_Vertical,1,Harwin,M20-9980346,6-pin ICSP Header 2x3,https://cdn.harwin.com/pdfs/M20-998.pdf
+SW1,SW_Push,Button_Switch_SMD:SW_SPST_CK_KXT3,1,C&K,KXT331LHS,Tactile Switch 4.2x3.2mm,https://www.ckswitches.com/media/1479/kxt3.pdf
+SW2,SW_DIP_x4,Button_Switch_THT:SW_DIP_SPSTx04_Slide_6.7x11.72mm_W7.62mm_P2.54mm,1,TE Connectivity,1825910-4,4-position DIP Switch,https://www.te.com/commerce/DocumentDelivery/DDEController?Action=showdoc&DocId=Customer+Drawing%7F1825910%7FB%7Fpdf%7FEnglish%7FENG_CD_1825910_B.pdf%7F1825910-4
+Y1,16MHz,Crystal:Crystal_HC49-4H_Vertical,1,Abracon,ABL-16.000MHZ-B2,16MHz Crystal HC-49/4H,https://abracon.com/Resonators/abl.pdf
+F1,500mA,Fuse:Fuse_1206_3216Metric,1,Littelfuse,0466001.NR,500mA PTC Resettable Fuse 1206,https://www.littelfuse.com/~/media/electronics/datasheets/resettable_ptcs/littelfuse_ptc_0466_datasheet.pdf.pdf
+TP1,TestPoint,TestPoint:TestPoint_Pad_D2.0mm,4,Keystone,5015,Test Point Pad 2.0mm,https://www.keyelco.com/userAssets/file/M65p48.pdf
+FB1,600ohm@100MHz,Ferrite_SMD:L_0603_1608Metric,2,Murata,BLM18PG601SN1D,Ferrite Bead 600Ω@100MHz 0603,https://www.murata.com/en-us/products/productdetail?partno=BLM18PG601SN1D

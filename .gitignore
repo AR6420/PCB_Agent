@@ -1,0 +1,210 @@
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+*.lcov
+
+# nyc test coverage
+.nyc_output
+
+# Dependency directories
+node_modules/
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Microbundle cache
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# dotenv environment variables file
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# parcel-bundler cache (https://parceljs.org/)
+.cache
+.parcel-cache
+
+# Next.js build output
+.next
+
+# Nuxt.js build / generate output
+.nuxt
+dist
+
+# Gatsby files
+.cache/
+public
+
+# Storybook build outputs
+.out
+.storybook-out
+
+# Temporary folders
+tmp/
+temp/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# Database
+*.db
+*.sqlite3
+
+# Docker
+.dockerignore
+
+# Backup files
+*.bak
+*.backup
+*.orig
+
+# PCB Agent specific files
+# Generated test files (but keep templates and examples)
+backend/test_output*.kicad_sch
+backend/test_outputs/
+backend/test_complete_pipeline.kicad_sch
+backend/test_component_analysis.json
+backend/final_test_output.kicad_sch
+
+# Output directories with generated files
+backend/output/*.kicad_sch
+backend/output/*.json
+backend/output/test_*
+!backend/output/README.md
+
+# Routing benchmark results
+backend/routing_benchmark_results.json
+
+# Test result files
+backend/scripts/test_report_*.txt
+backend/scripts/test_results_*.json
+
+# Library cache and indexes (keep structure, ignore contents)
+backend/libraries/cache/*
+backend/libraries/indexes/*
+!backend/libraries/cache/.gitkeep
+!backend/libraries/indexes/.gitkeep
+
+# Backend server logs
+backend/server.log
+
+# Health check results
+health_check_results.json
+
+# Test data that gets generated
+test_real_pcb.log
+
+# User configuration (private)
+.claude/
+
+# Additional generated files and test outputs
+test_*.kicad_sch
+*_test*.kicad_sch
+debug_*.kicad_sch
+*_fixes_*.kicad_sch
+*_fixed.kicad_sch
+dev_environment_report.json
+test_report_*.json
+test_run_output.txt
+
+# Temporary files and databases
+backend/temp_*.py
+backend/database/
+backend/*.kicad_sch

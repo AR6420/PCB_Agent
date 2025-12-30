@@ -1,0 +1,18 @@
+.title OpAmp Circuit
+.include standard.lib
+
+* Components
+R1 IN+ N001 10k
+R2 N001 OUT 100k
+C1 N001 GND 1p
+U1 IN+ IN- VCC VEE OUT LM741
+
+* Power supplies
+VCC VCC GND DC 15
+VEE VEE GND DC -15
+VIN IN+ GND SINE(0 1 1k)
+
+* Analysis
+.tran 0 5m 0 10u
+.ac dec 100 1 1meg
+.end

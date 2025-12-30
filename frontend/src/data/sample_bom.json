@@ -1,0 +1,574 @@
+{
+  "project": {
+    "name": "Arduino-Compatible MCU Board",
+    "version": "1.2",
+    "description": "Open-source microcontroller development board with WiFi capability",
+    "created_date": "2024-01-15",
+    "created_by": "PCB Design Team",
+    "board_size": {
+      "width": 68.6,
+      "height": 53.4,
+      "thickness": 1.6,
+      "units": "mm"
+    }
+  },
+  "metadata": {
+    "bom_version": "1.0",
+    "component_count": 35,
+    "total_parts": 42,
+    "estimated_cost": 18.50,
+    "currency": "USD",
+    "notes": "All components are RoHS compliant and suitable for lead-free soldering"
+  },
+  "components": [
+    {
+      "reference": "U1",
+      "value": "ATmega328P-AU",
+      "footprint": "Package_QFP:TQFP-32_7x7mm_P0.8mm",
+      "quantity": 1,
+      "description": "8-bit AVR Microcontroller with 32KB Flash",
+      "category": "Microcontroller",
+      "datasheet": "https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-7810-Automotive-Microcontrollers-ATmega328P_Datasheet.pdf",
+      "manufacturers": [
+        {
+          "name": "Microchip Technology",
+          "part_number": "ATMEGA328P-AU",
+          "unit_price": 2.45,
+          "stock_status": "In Stock",
+          "lead_time_weeks": 2,
+          "moq": 1
+        },
+        {
+          "name": "Atmel",
+          "part_number": "ATMEGA328P-AU",
+          "unit_price": 2.40,
+          "stock_status": "Limited",
+          "lead_time_weeks": 4,
+          "moq": 25
+        }
+      ],
+      "specifications": {
+        "flash_memory": "32KB",
+        "sram": "2KB",
+        "eeprom": "1KB",
+        "io_pins": 23,
+        "adc_channels": 8,
+        "pwm_channels": 6,
+        "operating_voltage": "1.8V - 5.5V",
+        "max_frequency": "20MHz",
+        "package": "TQFP-32"
+      },
+      "assembly": {
+        "placement": "top",
+        "rotation": 0,
+        "position": {"x": 33.02, "y": 26.67},
+        "assembly_notes": "Ensure proper orientation - pin 1 marking"
+      }
+    },
+    {
+      "reference": "U2",
+      "value": "ESP32-WROOM-32D",
+      "footprint": "RF_Module:ESP32-WROOM-32",
+      "quantity": 1,
+      "description": "WiFi + Bluetooth Combo Module",
+      "category": "RF Module",
+      "datasheet": "https://www.espressif.com/sites/default/files/documentation/esp32-wroom-32d_esp32-wroom-32u_datasheet_en.pdf",
+      "manufacturers": [
+        {
+          "name": "Espressif Systems",
+          "part_number": "ESP32-WROOM-32D",
+          "unit_price": 3.80,
+          "stock_status": "In Stock",
+          "lead_time_weeks": 1,
+          "moq": 1
+        }
+      ],
+      "specifications": {
+        "cpu": "Dual-core Xtensa 32-bit LX6",
+        "flash_memory": "4MB",
+        "sram": "520KB",
+        "wifi": "802.11 b/g/n",
+        "bluetooth": "4.2 BR/EDR and BLE",
+        "operating_voltage": "3.0V - 3.6V",
+        "operating_temperature": "-40°C to +85°C"
+      },
+      "assembly": {
+        "placement": "top",
+        "rotation": 0,
+        "position": {"x": 54.61, "y": 26.67},
+        "assembly_notes": "Pre-certified module, handle with ESD precautions"
+      }
+    },
+    {
+      "reference": "U3",
+      "value": "AMS1117-3.3",
+      "footprint": "Package_SO:SOT-223-3_TabPin2",
+      "quantity": 1,
+      "description": "1A Low Dropout Linear Regulator",
+      "category": "Power Management",
+      "datasheet": "https://www.advanced-monolithic.com/pdf/ds1117.pdf",
+      "manufacturers": [
+        {
+          "name": "Advanced Monolithic Systems",
+          "part_number": "AMS1117-3.3",
+          "unit_price": 0.18,
+          "stock_status": "In Stock",
+          "lead_time_weeks": 1,
+          "moq": 10
+        },
+        {
+          "name": "Diodes Incorporated",
+          "part_number": "AZ1117H-3.3TRG1",
+          "unit_price": 0.22,
+          "stock_status": "In Stock",
+          "lead_time_weeks": 2,
+          "moq": 1
+        }
+      ],
+      "specifications": {
+        "input_voltage": "4.75V - 15V",
+        "output_voltage": "3.3V",
+        "output_current": "1A",
+        "dropout_voltage": "1.3V",
+        "line_regulation": "0.2%",
+        "load_regulation": "0.4%"
+      },
+      "assembly": {
+        "placement": "top",
+        "rotation": 180,
+        "position": {"x": 15.24, "y": 40.64},
+        "assembly_notes": "Heat sink tab connected to GND"
+      }
+    },
+    {
+      "reference": "R1",
+      "value": "10K",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "quantity": 1,
+      "description": "Pull-up resistor for reset line",
+      "category": "Passive - Resistor",
+      "datasheet": "https://www.yageo.com/documents/recent/PYu-RC_Group_51_RoHS_L_11.pdf",
+      "manufacturers": [
+        {
+          "name": "Yageo",
+          "part_number": "RC0805FR-0710KL",
+          "unit_price": 0.002,
+          "stock_status": "In Stock",
+          "lead_time_weeks": 1,
+          "moq": 1000
+        },
+        {
+          "name": "Vishay",
+          "part_number": "CRCW080510K0FKEA",
+          "unit_price": 0.003,
+          "stock_status": "In Stock",
+          "lead_time_weeks": 2,
+          "moq": 500
+        }
+      ],
+      "specifications": {
+        "resistance": "10kΩ",
+        "tolerance": "±1%",
+        "power_rating": "0.125W",
+        "temperature_coefficient": "±100ppm/°C",
+        "package": "0805"
+      },
+      "assembly": {
+        "placement": "top",
+        "rotation": 0,
+        "position": {"x": 30.48, "y": 35.56}
+      }
+    },
+    {
+      "reference": "R2,R3",
+      "value": "22",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "quantity": 2,
+      "description": "Series resistors for USB data lines",
+      "category": "Passive - Resistor",
+      "datasheet": "https://industrial.panasonic.com/content/data/SC/ds/ds7/ERJ3EKF_EG_EKR_EGR.pdf",
+      "manufacturers": [
+        {
+          "name": "Panasonic",
+          "part_number": "ERJ-3EKF22R0V",
+          "unit_price": 0.002,
+          "stock_status": "In Stock",
+          "lead_time_weeks": 1,
+          "moq": 1000
+        }
+      ],
+      "specifications": {
+        "resistance": "22Ω",
+        "tolerance": "±1%",
+        "power_rating": "0.1W",
+        "temperature_coefficient": "±100ppm/°C",
+        "package": "0603"
+      },
+      "assembly": {
+        "placement": "top",
+        "rotation": 90,
+        "position": {"x": 12.7, "y": 20.32},
+        "assembly_notes": "Match pair for differential signaling"
+      }
+    },
+    {
+      "reference": "C1,C2",
+      "value": "22pF",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "quantity": 2,
+      "description": "Crystal load capacitors",
+      "category": "Passive - Capacitor",
+      "datasheet": "https://content.kemet.com/datasheets/KEM_C1002_X7R_SMD.pdf",
+      "manufacturers": [
+        {
+          "name": "Kemet",
+          "part_number": "C0603C220J5GACTU",
+          "unit_price": 0.05,
+          "stock_status": "In Stock",
+          "lead_time_weeks": 2,
+          "moq": 100
+        },
+        {
+          "name": "Murata",
+          "part_number": "GRM1885C1H220JA01D",
+          "unit_price": 0.04,
+          "stock_status": "In Stock",
+          "lead_time_weeks": 1,
+          "moq": 250
+        }
+      ],
+      "specifications": {
+        "capacitance": "22pF",
+        "tolerance": "±5%",
+        "voltage_rating": "50V",
+        "dielectric": "C0G/NP0",
+        "temperature_coefficient": "±30ppm/°C",
+        "package": "0603"
+      },
+      "assembly": {
+        "placement": "top",
+        "rotation": 0,
+        "position": {"x": 25.4, "y": 15.24},
+        "assembly_notes": "Place close to crystal for stable oscillation"
+      }
+    },
+    {
+      "reference": "C3,C4,C5",
+      "value": "100nF",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "quantity": 3,
+      "description": "Decoupling capacitors for power supply filtering",
+      "category": "Passive - Capacitor",
+      "datasheet": "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM21BR71H104KA01-01.pdf",
+      "manufacturers": [
+        {
+          "name": "Murata",
+          "part_number": "GRM21BR71H104KA01L",
+          "unit_price": 0.01,
+          "stock_status": "In Stock",
+          "lead_time_weeks": 1,
+          "moq": 1000
+        },
+        {
+          "name": "Samsung",
+          "part_number": "CL21B104KBCNNNC",
+          "unit_price": 0.008,
+          "stock_status": "In Stock",
+          "lead_time_weeks": 2,
+          "moq": 2000
+        }
+      ],
+      "specifications": {
+        "capacitance": "100nF",
+        "tolerance": "±10%",
+        "voltage_rating": "50V",
+        "dielectric": "X7R",
+        "temperature_coefficient": "±15%",
+        "package": "0805"
+      },
+      "assembly": {
+        "placement": "top",
+        "rotation": 0,
+        "position": {"x": 40.64, "y": 30.48},
+        "assembly_notes": "Place close to IC power pins"
+      }
+    },
+    {
+      "reference": "C6",
+      "value": "10uF",
+      "footprint": "Capacitor_SMD:C_1206_3216Metric",
+      "quantity": 1,
+      "description": "Bulk capacitor for power supply",
+      "category": "Passive - Capacitor",
+      "datasheet": "https://product.tdk.com/info/en/catalog/datasheets/mlcc_commercial_general_en.pdf",
+      "manufacturers": [
+        {
+          "name": "TDK",
+          "part_number": "C3216X7R1E106K160AB",
+          "unit_price": 0.08,
+          "stock_status": "In Stock",
+          "lead_time_weeks": 2,
+          "moq": 100
+        }
+      ],
+      "specifications": {
+        "capacitance": "10µF",
+        "tolerance": "±10%",
+        "voltage_rating": "25V",
+        "dielectric": "X7R",
+        "esr": "10mΩ",
+        "package": "1206"
+      },
+      "assembly": {
+        "placement": "top",
+        "rotation": 0,
+        "position": {"x": 20.32, "y": 43.18}
+      }
+    },
+    {
+      "reference": "L1",
+      "value": "10uH",
+      "footprint": "Inductor_SMD:L_1210_3225Metric",
+      "quantity": 1,
+      "description": "Power inductor for switching regulator",
+      "category": "Passive - Inductor",
+      "datasheet": "https://www.coilcraft.com/pdfs/xal1210.pdf",
+      "manufacturers": [
+        {
+          "name": "Coilcraft",
+          "part_number": "XAL1210-103MEB",
+          "unit_price": 0.85,
+          "stock_status": "In Stock",
+          "lead_time_weeks": 3,
+          "moq": 10
+        }
+      ],
+      "specifications": {
+        "inductance": "10µH",
+        "tolerance": "±20%",
+        "current_rating": "4.3A",
+        "dc_resistance": "18mΩ",
+        "saturation_current": "6.0A",
+        "package": "1210"
+      },
+      "assembly": {
+        "placement": "top",
+        "rotation": 0,
+        "position": {"x": 45.72, "y": 43.18},
+        "assembly_notes": "Keep away from sensitive analog circuits"
+      }
+    },
+    {
+      "reference": "D1",
+      "value": "1N4148WS",
+      "footprint": "Diode_SMD:D_SOD-323",
+      "quantity": 1,
+      "description": "Fast switching diode for reverse protection",
+      "category": "Semiconductor - Diode",
+      "datasheet": "https://www.vishay.com/docs/81857/1n4148ws.pdf",
+      "manufacturers": [
+        {
+          "name": "Vishay",
+          "part_number": "1N4148WS-E3-08",
+          "unit_price": 0.05,
+          "stock_status": "In Stock",
+          "lead_time_weeks": 1,
+          "moq": 100
+        }
+      ],
+      "specifications": {
+        "forward_voltage": "1.25V",
+        "reverse_voltage": "100V",
+        "forward_current": "300mA",
+        "reverse_recovery_time": "4ns",
+        "package": "SOD-323"
+      },
+      "assembly": {
+        "placement": "top",
+        "rotation": 180,
+        "position": {"x": 10.16, "y": 35.56},
+        "assembly_notes": "Ensure correct polarity - cathode to positive rail"
+      }
+    },
+    {
+      "reference": "LED1",
+      "value": "Green",
+      "footprint": "LED_SMD:LED_0805_2012Metric",
+      "quantity": 1,
+      "description": "Power indicator LED",
+      "category": "Optoelectronics - LED",
+      "datasheet": "https://www.kingbrightusa.com/images/catalog/SPEC/APT2012CGCK.pdf",
+      "manufacturers": [
+        {
+          "name": "Kingbright",
+          "part_number": "APT2012CGCK",
+          "unit_price": 0.12,
+          "stock_status": "In Stock",
+          "lead_time_weeks": 2,
+          "moq": 50
+        }
+      ],
+      "specifications": {
+        "color": "Green",
+        "wavelength": "525nm",
+        "forward_voltage": "2.1V",
+        "forward_current": "20mA",
+        "luminous_intensity": "56mcd",
+        "viewing_angle": "130°",
+        "package": "0805"
+      },
+      "assembly": {
+        "placement": "top",
+        "rotation": 0,
+        "position": {"x": 60.96, "y": 45.72}
+      }
+    },
+    {
+      "reference": "SW1",
+      "value": "Reset",
+      "footprint": "Button_Switch_SMD:SW_SPST_CK_KXT3",
+      "quantity": 1,
+      "description": "Reset button for microcontroller",
+      "category": "Electromechanical - Switch",
+      "datasheet": "https://www.ckswitches.com/media/1479/kxt3.pdf",
+      "manufacturers": [
+        {
+          "name": "C&K Components",
+          "part_number": "KXT331LHS",
+          "unit_price": 0.45,
+          "stock_status": "In Stock",
+          "lead_time_weeks": 2,
+          "moq": 25
+        }
+      ],
+      "specifications": {
+        "type": "Tactile",
+        "actuation_force": "260gf",
+        "contact_rating": "50mA @ 12VDC",
+        "operating_temperature": "-40°C to +85°C",
+        "electrical_life": "1,000,000 cycles",
+        "dimensions": "4.2×3.2×2.5mm"
+      },
+      "assembly": {
+        "placement": "top",
+        "rotation": 0,
+        "position": {"x": 35.56, "y": 10.16},
+        "assembly_notes": "Accessible from board edge"
+      }
+    },
+    {
+      "reference": "J1",
+      "value": "USB_Micro_B",
+      "footprint": "Connector_USB:USB_Micro-B_Molex_47346-0001",
+      "quantity": 1,
+      "description": "USB connector for programming and power",
+      "category": "Connector - USB",
+      "datasheet": "https://www.molex.com/pdm_docs/sd/473460001_sd.pdf",
+      "manufacturers": [
+        {
+          "name": "Molex",
+          "part_number": "47346-0001",
+          "unit_price": 0.75,
+          "stock_status": "In Stock",
+          "lead_time_weeks": 1,
+          "moq": 10
+        }
+      ],
+      "specifications": {
+        "type": "Micro USB Type B",
+        "mounting": "SMT",
+        "current_rating": "1.8A",
+        "voltage_rating": "30V",
+        "mating_cycles": "10,000",
+        "operating_temperature": "-55°C to +85°C"
+      },
+      "assembly": {
+        "placement": "top",
+        "rotation": 0,
+        "position": {"x": 2.54, "y": 26.67},
+        "assembly_notes": "Mechanical stress relief required"
+      }
+    },
+    {
+      "reference": "J2",
+      "value": "GPIO_Header",
+      "footprint": "Connector_PinHeader:PinHeader_1x08_P2.54mm_Vertical",
+      "quantity": 2,
+      "description": "GPIO expansion headers",
+      "category": "Connector - Header",
+      "datasheet": "https://www.sullins.com/products/board-to-board-connectors/pin-headers",
+      "manufacturers": [
+        {
+          "name": "Sullins Connector Solutions",
+          "part_number": "PREC008SAAN-RC",
+          "unit_price": 0.15,
+          "stock_status": "In Stock",
+          "lead_time_weeks": 1,
+          "moq": 50
+        }
+      ],
+      "specifications": {
+        "pins": 8,
+        "pitch": "2.54mm",
+        "current_rating": "3A",
+        "voltage_rating": "250V",
+        "contact_material": "Phosphor Bronze",
+        "plating": "Gold over Nickel"
+      },
+      "assembly": {
+        "placement": "top",
+        "rotation": 0,
+        "position": {"x": 63.5, "y": 20.32},
+        "assembly_notes": "Arduino-compatible pin spacing"
+      }
+    },
+    {
+      "reference": "Y1",
+      "value": "16MHz",
+      "footprint": "Crystal:Crystal_HC49-4H_Vertical",
+      "quantity": 1,
+      "description": "Main system clock crystal",
+      "category": "Timing - Crystal",
+      "datasheet": "https://abracon.com/Resonators/abl.pdf",
+      "manufacturers": [
+        {
+          "name": "Abracon",
+          "part_number": "ABL-16.000MHZ-B2",
+          "unit_price": 0.35,
+          "stock_status": "In Stock",
+          "lead_time_weeks": 2,
+          "moq": 25
+        }
+      ],
+      "specifications": {
+        "frequency": "16MHz",
+        "frequency_tolerance": "±30ppm",
+        "frequency_stability": "±50ppm",
+        "load_capacitance": "18pF",
+        "esr": "60Ω",
+        "operating_temperature": "-10°C to +60°C"
+      },
+      "assembly": {
+        "placement": "top",
+        "rotation": 0,
+        "position": {"x": 27.94, "y": 20.32},
+        "assembly_notes": "Keep traces short and symmetric to load capacitors"
+      }
+    }
+  ],
+  "design_rules": {
+    "minimum_via_size": 0.2,
+    "minimum_trace_width": 0.1,
+    "minimum_spacing": 0.1,
+    "copper_thickness": 0.035,
+    "solder_mask_expansion": 0.05,
+    "silkscreen_line_width": 0.15
+  },
+  "assembly_instructions": {
+    "solder_paste_stencil": "Required for SMD components",
+    "reflow_profile": "Lead-free SAC305",
+    "placement_accuracy": "±0.05mm for fine-pitch components",
+    "inspection": "AOI recommended for QFP and BGA packages",
+    "test_points": "Provide for power rails and critical signals"
+  }
+}

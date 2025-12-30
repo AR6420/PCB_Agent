@@ -1,0 +1,7 @@
+Reference,Value,Footprint,Description,Quantity
+R3,330,Resistor_SMD:R_0805_2012Metric,330 Ohm Resistor,1
+R4,1K,Resistor_SMD:R_0805_2012Metric,1K Ohm Resistor,1
+D3,Blue LED,LED_SMD:LED_0805_2012Metric,Blue LED,1
+D4,Red LED,LED_SMD:LED_0805_2012Metric,Red LED,1
+C2,47uF,Capacitor_SMD:C_0805_2012Metric,47uF Capacitor,1
+U2,ESP32,Package_QFP:QFN-32-1EP_5x5mm_P0.5mm_EP3.6x3.6mm,ESP32 Microcontroller,1

@@ -1,0 +1,5 @@
+Reference,Value,Footprint,Description
+R1,1K,R_0805,Resistor
+C1,100nF,C_0805,Capacitor
+D1,Red LED,LED_0805,LED
+U1,ATmega328P,QFP-32,Microcontroller

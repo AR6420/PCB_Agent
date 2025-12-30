@@ -1,0 +1,25 @@
+{
+  "mcpServers": {
+    "supabase": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@supabase/mcp-server-supabase",
+        "--project-ref=rkvabzzhudhobpmqyyil"
+      ],
+      "env": {
+        "SUPABASE_ACCESS_TOKEN": "sbp_1fe35159c0ad506eb6631d1d67284ff2ac916618"
+      }
+    },
+    "LangSmith API MCP Server": {
+      "command": "/Library/Frameworks/Python.framework/Versions/3.13/bin/uvx",
+      "args": [
+        "langsmith-mcp-server"
+      ],
+      "env": {
+        "LANGSMITH_API_KEY": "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",
+        "LANGSMITH_ENDPOINT": "https://api.smith.langchain.com"
+      }
+    }
+  }
+}

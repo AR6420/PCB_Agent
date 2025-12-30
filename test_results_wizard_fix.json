@@ -1,0 +1,67 @@
+{
+  "test_status": "COMPLETED",
+  "api_calls": [
+    {
+      "url": "http://127.0.0.1:3010/api/v1/bom/llm-status",
+      "status": 200,
+      "timestamp": 338787.043406333
+    },
+    {
+      "url": "http://127.0.0.1:3010/api/v1/bom/llm-status",
+      "status": 200,
+      "timestamp": 338787.048152166
+    },
+    {
+      "url": "http://127.0.0.1:3010/api/v1/bom/llm-status",
+      "status": 200,
+      "timestamp": 338788.932684208
+    },
+    {
+      "url": "http://127.0.0.1:3010/api/v1/llm/status",
+      "status": 200,
+      "timestamp": 338788.933052916
+    },
+    {
+      "url": "http://127.0.0.1:3010/api/v1/bom/llm-status",
+      "status": 200,
+      "timestamp": 338790.103189166
+    },
+    {
+      "url": "http://127.0.0.1:3010/api/v1/llm/status",
+      "status": 200,
+      "timestamp": 338790.106299541
+    },
+    {
+      "url": "http://127.0.0.1:3010/api/v1/bom/parse",
+      "status": 200,
+      "timestamp": 338790.112580791
+    },
+    {
+      "url": "http://127.0.0.1:3010/api/v1/bom/parse",
+      "status": 200,
+      "timestamp": 338795.124502458
+    },
+    {
+      "url": "http://127.0.0.1:3010/api/v1/library/bom/match",
+      "status": 200,
+      "timestamp": 338795.136611541
+    },
+    {
+      "url": "http://127.0.0.1:3010/api/v1/bom/convert-with-labels",
+      "status": 200,
+      "timestamp": 338795.148550958
+    }
+  ],
+  "errors": [],
+  "screenshots": [
+    "01_initial_load.png",
+    "02_bom_tab.png",
+    "03_file_uploaded.png",
+    "04_wizard_mode.png",
+    "05_generation_started.png",
+    "06_final_state.png"
+  ],
+  "wizard_initialized": true,
+  "no_422_errors": true,
+  "correct_endpoint_called": true
+}

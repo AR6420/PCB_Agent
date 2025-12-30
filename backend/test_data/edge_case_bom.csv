@@ -1,0 +1,6 @@
+Reference,Value,Footprint,Description,Manufacturer,Part Number
+R1,"10k Ω",Resistor_SMD:R_0805_2012Metric,"Resistor with ""quotes""",Test Mfg,"Part-123"
+C1,100nF/50V,Capacitor_SMD:C_0805_2012Metric,Cap with	tabs and
+newlines,Multi
+Line Mfg,Part#456
+U1,μController,Package_QFP:LQFP-32_7x7mm_P0.8mm,Microcontroller with µ symbols,Special®Mfg,µC-789

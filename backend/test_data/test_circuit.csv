@@ -1,0 +1,11 @@
+Reference,Value,Footprint,Description,Manufacturer,Part Number
+R1,330,Resistor_SMD:R_0805_2012Metric,330 ohm resistor,Yageo,RC0805FR-07330RL
+R2,10K,Resistor_SMD:R_0805_2012Metric,10k ohm resistor,Yageo,RC0805FR-0710KL
+D1,Red LED,LED_SMD:LED_0805_2012Metric,Red LED,Lite-On,LTST-C170KRKT
+D2,Green LED,LED_SMD:LED_0805_2012Metric,Green LED,Lite-On,LTST-C170KGKT
+U1,ATtiny85,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,8-bit microcontroller,Microchip,ATTINY85-20SU
+C1,100nF,Capacitor_SMD:C_0805_2012Metric,Ceramic capacitor,Murata,GCM188R71H104KA57D
+C2,10uF,Capacitor_SMD:C_1206_3216Metric,Tantalum capacitor,Kemet,T491A106K016AT
+BT1,3.3V,Battery:BatteryHolder_Keystone_1058_1x2032,Coin cell battery holder,Keystone,1058
+SW1,Tactile,Button_Switch_SMD:SW_SPST_CK_RS282G05A3,Tactile switch,C&K,RS-282G05A-05-SMT
+Y1,16MHz,Crystal:Crystal_SMD_HC49-SD,Crystal oscillator,Abracon,ABL-16.000MHZ-B2

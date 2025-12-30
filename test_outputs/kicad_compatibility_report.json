@@ -1,0 +1,271 @@
+{
+  "timestamp": "2025-07-09 10:01:22",
+  "summary": {
+    "success": false,
+    "total_tests": 6,
+    "successful_tests": 4,
+    "failed_tests": 2,
+    "success_rate": 66.66666666666666,
+    "total_duration": 0.07286286354064941,
+    "average_duration": 0.012143810590108236,
+    "compatibility_distribution": {
+      "partial": 4
+    },
+    "kicad_version": null,
+    "kicad_available": false
+  },
+  "test_results": [
+    {
+      "test_name": "KiCad Compatibility Test - complex_bom.csv",
+      "bom_file": "/Users/aswnthraja/PCB_Agent/backend/tests/data/sample_boms/complex_bom.csv",
+      "success": true,
+      "duration": 0.019732952117919922,
+      "components_count": 45,
+      "sexp_size": 73900,
+      "compatibility_level": "partial",
+      "compatibility_score": 0.676271186440678,
+      "validation_issues": 21,
+      "error_count": 3,
+      "warning_count": 18,
+      "info_count": 0,
+      "symbol_references": {},
+      "footprint_references": {},
+      "kicad_version": null,
+      "error_message": null,
+      "validation_details": {
+        "syntax_check": {
+          "passed": false,
+          "issues_found": [],
+          "score": 0.0
+        },
+        "structure_check": {
+          "passed": true,
+          "issues_found": [],
+          "score": 1.0
+        },
+        "symbol_check": {
+          "passed": true,
+          "issues_found": [],
+          "score": 1.0
+        },
+        "footprint_check": {
+          "passed": true,
+          "issues_found": [],
+          "score": 1.0
+        },
+        "component_check": {
+          "passed": false,
+          "issues_found": [],
+          "score": 0.7627118644067796
+        },
+        "kicad_parse_check": {
+          "passed": true,
+          "issues_found": [],
+          "score": 1.0,
+          "kicad_available": false,
+          "parser_output": null
+        }
+      }
+    },
+    {
+      "test_name": "KiCad Compatibility Test - edge_cases_bom.csv",
+      "bom_file": "/Users/aswnthraja/PCB_Agent/backend/tests/data/sample_boms/edge_cases_bom.csv",
+      "success": false,
+      "duration": 0.004739046096801758,
+      "components_count": 0,
+      "sexp_size": 0,
+      "compatibility_level": "incompatible",
+      "compatibility_score": 0.0,
+      "validation_issues": 0,
+      "error_count": 1,
+      "warning_count": 0,
+      "info_count": 0,
+      "symbol_references": {},
+      "footprint_references": {},
+      "kicad_version": null,
+      "error_message": "No components found in BOM file",
+      "validation_details": null
+    },
+    {
+      "test_name": "KiCad Compatibility Test - invalid_bom.csv",
+      "bom_file": "/Users/aswnthraja/PCB_Agent/backend/tests/data/sample_boms/invalid_bom.csv",
+      "success": false,
+      "duration": 0.0012171268463134766,
+      "components_count": 0,
+      "sexp_size": 0,
+      "compatibility_level": "incompatible",
+      "compatibility_score": 0.0,
+      "validation_issues": 0,
+      "error_count": 1,
+      "warning_count": 0,
+      "info_count": 0,
+      "symbol_references": {},
+      "footprint_references": {},
+      "kicad_version": null,
+      "error_message": "No components found in BOM file",
+      "validation_details": null
+    },
+    {
+      "test_name": "KiCad Compatibility Test - large_bom.csv",
+      "bom_file": "/Users/aswnthraja/PCB_Agent/backend/tests/data/sample_boms/large_bom.csv",
+      "success": true,
+      "duration": 0.03784823417663574,
+      "components_count": 124,
+      "sexp_size": 164830,
+      "compatibility_level": "partial",
+      "compatibility_score": 0.6885714285714286,
+      "validation_issues": 23,
+      "error_count": 3,
+      "warning_count": 20,
+      "info_count": 0,
+      "symbol_references": {},
+      "footprint_references": {},
+      "kicad_version": null,
+      "error_message": null,
+      "validation_details": {
+        "syntax_check": {
+          "passed": false,
+          "issues_found": [],
+          "score": 0.0
+        },
+        "structure_check": {
+          "passed": true,
+          "issues_found": [],
+          "score": 1.0
+        },
+        "symbol_check": {
+          "passed": true,
+          "issues_found": [],
+          "score": 1.0
+        },
+        "footprint_check": {
+          "passed": true,
+          "issues_found": [],
+          "score": 1.0
+        },
+        "component_check": {
+          "passed": false,
+          "issues_found": [],
+          "score": 0.8857142857142857
+        },
+        "kicad_parse_check": {
+          "passed": true,
+          "issues_found": [],
+          "score": 1.0,
+          "kicad_available": false,
+          "parser_output": null
+        }
+      }
+    },
+    {
+      "test_name": "KiCad Compatibility Test - simple_bom.csv",
+      "bom_file": "/Users/aswnthraja/PCB_Agent/backend/tests/data/sample_boms/simple_bom.csv",
+      "success": true,
+      "duration": 0.004954099655151367,
+      "components_count": 10,
+      "sexp_size": 16792,
+      "compatibility_level": "partial",
+      "compatibility_score": 0.6714285714285714,
+      "validation_issues": 11,
+      "error_count": 3,
+      "warning_count": 8,
+      "info_count": 0,
+      "symbol_references": {},
+      "footprint_references": {},
+      "kicad_version": null,
+      "error_message": null,
+      "validation_details": {
+        "syntax_check": {
+          "passed": false,
+          "issues_found": [],
+          "score": 0.0
+        },
+        "structure_check": {
+          "passed": true,
+          "issues_found": [],
+          "score": 1.0
+        },
+        "symbol_check": {
+          "passed": true,
+          "issues_found": [],
+          "score": 1.0
+        },
+        "footprint_check": {
+          "passed": true,
+          "issues_found": [],
+          "score": 1.0
+        },
+        "component_check": {
+          "passed": true,
+          "issues_found": [],
+          "score": 0.7142857142857143
+        },
+        "kicad_parse_check": {
+          "passed": true,
+          "issues_found": [],
+          "score": 1.0,
+          "kicad_available": false,
+          "parser_output": null
+        }
+      }
+    },
+    {
+      "test_name": "KiCad Compatibility Test - simple_bom.json",
+      "bom_file": "/Users/aswnthraja/PCB_Agent/backend/tests/data/sample_boms/simple_bom.json",
+      "success": true,
+      "duration": 0.003977060317993164,
+      "components_count": 8,
+      "sexp_size": 15936,
+      "compatibility_level": "partial",
+      "compatibility_score": 0.6666666666666666,
+      "validation_issues": 11,
+      "error_count": 3,
+      "warning_count": 8,
+      "info_count": 0,
+      "symbol_references": {},
+      "footprint_references": {},
+      "kicad_version": null,
+      "error_message": null,
+      "validation_details": {
+        "syntax_check": {
+          "passed": false,
+          "issues_found": [],
+          "score": 0.0
+        },
+        "structure_check": {
+          "passed": true,
+          "issues_found": [],
+          "score": 1.0
+        },
+        "symbol_check": {
+          "passed": true,
+          "issues_found": [],
+          "score": 1.0
+        },
+        "footprint_check": {
+          "passed": true,
+          "issues_found": [],
+          "score": 1.0
+        },
+        "component_check": {
+          "passed": true,
+          "issues_found": [],
+          "score": 0.6666666666666667
+        },
+        "kicad_parse_check": {
+          "passed": true,
+          "issues_found": [],
+          "score": 1.0,
+          "kicad_available": false,
+          "parser_output": null
+        }
+      }
+    }
+  ],
+  "test_environment": {
+    "python_version": "3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 08:22:19) [Clang 14.0.6 ]",
+    "test_data_dir": "/Users/aswnthraja/PCB_Agent/backend/tests/data/sample_boms",
+    "output_dir": "/Users/aswnthraja/PCB_Agent/test_outputs",
+    "kicad_path": null
+  }
+}

@@ -1,0 +1,1 @@
+# Complete symbol definitions for KiCad S-expression generation

@@ -1,0 +1,6 @@
+Reference,Value,Footprint,Description,Manufacturer,Part Number
+D1,LED_RED,LED_SMD:LED_0805_2012Metric,Red LED 0805,Lite-On,LTST-C170KRKT
+D2,LED_GREEN,LED_SMD:LED_0805_2012Metric,Green LED 0805,Lite-On,LTST-C170KGKT
+SW1,PUSH_BUTTON,Button_Switch_SMD:SW_SPST_EVQP2,Tactile switch,Panasonic,EVQ-P2B02Q
+J1,USB_C,Connector_USB:USB_C_Receptacle_Palconn_UTC16-G,USB-C connector,Palconn,UTC16-G
+FB1,FERRITE_BEAD,Inductor_SMD:L_0603_1608Metric,Ferrite bead 0603,Murata,BLM18PG121SN1D

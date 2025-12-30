@@ -1,0 +1,604 @@
+(kicad_sch (version 20230121) (generator "PCB Agent v2 Dynamic")
+
+  (uuid "f0e47958-f21d-46bb-ac8d-c31002aea0a0")
+
+  (paper "A4")
+
+  (title_block
+    (title "Final Working KiCad Schematic")
+    (date "2025-07-26")
+    (rev "5.0")
+    (company "PCB Agent v2 - Component Symbols Fixed")
+    (comment 1 "Generated from BOM with 20 components")
+    (comment 2 "Dynamic schematic based on actual BOM data"))
+
+  (lib_symbols
+    (symbol "Device:U_Small"
+      (pin_numbers hide)
+      (pin_names (offset 0.254) hide)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "U"
+        (at 0.762 0.508 0)
+        (effects (font (size 1.27 1.27)) (justify left)))
+      (property "Value" "U_Small"
+        (at 0.762 -1.016 0)
+        (effects (font (size 1.27 1.27)) (justify left)))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects (font (size 1.27 1.27)) hide))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects (font (size 1.27 1.27)) hide))
+      (property "Description" "Microcontroller, generic small"
+        (at 0 0 0)
+        (effects (font (size 1.27 1.27)) hide))
+      (property "ki_keywords" "microcontroller u"
+        (at 0 0 0)
+        (effects (font (size 1.27 1.27)) hide))
+      (symbol "U_Small_0_1"
+        (rectangle (start -2.54 2.54) (end 2.54 -2.54)
+          (stroke (width 0.254) (type default))
+          (fill (type background)))
+        (polyline
+          (pts
+            (xy -2.54 1.905)
+            (xy -1.905 2.54)
+            (xy -2.54 2.54))
+          (stroke (width 0.254) (type default))
+          (fill (type background)))
+        (text "U" (at 0 0 0) (effects (font (size 1.27 1.27)))))
+      (symbol "U_Small_1_1"
+        (pin passive line (at -5.08 0 0) (length 2.54)
+          (name "1" (effects (font (size 1.27 1.27))))
+          (number "1" (effects (font (size 1.27 1.27)))))
+        (pin passive line (at 5.08 0 180) (length 2.54)
+          (name "2" (effects (font (size 1.27 1.27))))
+          (number "2" (effects (font (size 1.27 1.27)))))))
+    (symbol "Device:R_Small"
+      (pin_numbers hide)
+      (pin_names (offset 0.254) hide)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 0.762 0.508 0)
+        (effects (font (size 1.27 1.27)) (justify left)))
+      (property "Value" "R_Small"
+        (at 0.762 -1.016 0)
+        (effects (font (size 1.27 1.27)) (justify left)))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects (font (size 1.27 1.27)) hide))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects (font (size 1.27 1.27)) hide))
+      (property "Description" "Resistor, small symbol"
+        (at 0 0 0)
+        (effects (font (size 1.27 1.27)) hide))
+      (property "ki_keywords" "resistor r"
+        (at 0 0 0)
+        (effects (font (size 1.27 1.27)) hide))
+      (symbol "R_Small_0_1"
+        (rectangle (start -0.762 1.778) (end 0.762 -1.778)
+          (stroke (width 0.2032) (type default))
+          (fill (type none))))
+      (symbol "R_Small_1_1"
+        (pin passive line (at 0 2.54 270) (length 0.762)
+          (name "~" (effects (font (size 1.27 1.27))))
+          (number "1" (effects (font (size 1.27 1.27)))))
+        (pin passive line (at 0 -2.54 90) (length 0.762)
+          (name "~" (effects (font (size 1.27 1.27))))
+          (number "2" (effects (font (size 1.27 1.27)))))))
+    (symbol "Device:C_Small"
+      (pin_numbers hide)
+      (pin_names (offset 0.254) hide)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "C"
+        (at 0.762 0.508 0)
+        (effects (font (size 1.27 1.27)) (justify left)))
+      (property "Value" "C_Small"
+        (at 0.762 -1.016 0)
+        (effects (font (size 1.27 1.27)) (justify left)))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects (font (size 1.27 1.27)) hide))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects (font (size 1.27 1.27)) hide))
+      (property "Description" "Unpolarized capacitor, small symbol"
+        (at 0 0 0)
+        (effects (font (size 1.27 1.27)) hide))
+      (property "ki_keywords" "capacitor c"
+        (at 0 0 0)
+        (effects (font (size 1.27 1.27)) hide))
+      (symbol "C_Small_0_1"
+        (polyline
+          (pts
+            (xy -1.524 -0.508)
+            (xy 1.524 -0.508))
+          (stroke (width 0.3302) (type default))
+          (fill (type none)))
+        (polyline
+          (pts
+            (xy -1.524 0.508)
+            (xy 1.524 0.508))
+          (stroke (width 0.3048) (type default))
+          (fill (type none))))
+      (symbol "C_Small_1_1"
+        (pin passive line (at 0 2.54 270) (length 2.032)
+          (name "~" (effects (font (size 1.27 1.27))))
+          (number "1" (effects (font (size 1.27 1.27)))))
+        (pin passive line (at 0 -2.54 90) (length 2.032)
+          (name "~" (effects (font (size 1.27 1.27))))
+          (number "2" (effects (font (size 1.27 1.27)))))))
+    (symbol "Device:LED_Small"
+      (pin_numbers hide)
+      (pin_names (offset 0.254) hide)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "LED"
+        (at 0.762 0.508 0)
+        (effects (font (size 1.27 1.27)) (justify left)))
+      (property "Value" "LED_Small"
+        (at 0.762 -1.016 0)
+        (effects (font (size 1.27 1.27)) (justify left)))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects (font (size 1.27 1.27)) hide))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects (font (size 1.27 1.27)) hide))
+      (property "Description" "Light emitting diode, small symbol"
+        (at 0 0 0)
+        (effects (font (size 1.27 1.27)) hide))
+      (property "ki_keywords" "led led"
+        (at 0 0 0)
+        (effects (font (size 1.27 1.27)) hide))
+      (symbol "LED_Small_0_1"
+        (polyline
+          (pts
+            (xy -1.27 -1.27)
+            (xy -1.27 1.27)
+            (xy 1.27 0)
+            (xy -1.27 -1.27))
+          (stroke (width 0.254) (type default))
+          (fill (type none)))
+        (polyline
+          (pts
+            (xy 1.27 -1.27)
+            (xy 1.27 1.27))
+          (stroke (width 0.254) (type default))
+          (fill (type none))))
+      (symbol "LED_Small_1_1"
+        (pin passive line (at -3.81 0 0) (length 2.54)
+          (name "A" (effects (font (size 1.27 1.27))))
+          (number "1" (effects (font (size 1.27 1.27)))))
+        (pin passive line (at 3.81 0 180) (length 2.54)
+          (name "K" (effects (font (size 1.27 1.27))))
+          (number "2" (effects (font (size 1.27 1.27)))))))
+    (symbol "Switch:SW_Push_Small"
+      (pin_numbers hide)
+      (pin_names (offset 0.254) hide)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "SW"
+        (at 0.762 0.508 0)
+        (effects (font (size 1.27 1.27)) (justify left)))
+      (property "Value" "SW_Push_Small"
+        (at 0.762 -1.016 0)
+        (effects (font (size 1.27 1.27)) (justify left)))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects (font (size 1.27 1.27)) hide))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects (font (size 1.27 1.27)) hide))
+      (property "Description" "Push button switch, generic small"
+        (at 0 0 0)
+        (effects (font (size 1.27 1.27)) hide))
+      (property "ki_keywords" "switch sw"
+        (at 0 0 0)
+        (effects (font (size 1.27 1.27)) hide))
+      (symbol "SW_Push_Small_0_1"
+        (circle (center -1.27 0) (radius 0.254)
+          (stroke (width 0.254) (type default))
+          (fill (type outline)))
+        (circle (center 1.27 0) (radius 0.254)
+          (stroke (width 0.254) (type default))
+          (fill (type outline)))
+        (polyline
+          (pts
+            (xy -1.016 0.254)
+            (xy 1.016 1.27))
+          (stroke (width 0.254) (type default))
+          (fill (type none)))
+        (polyline
+          (pts
+            (xy 1.27 1.524)
+            (xy 1.016 1.27)
+            (xy 0.762 1.524))
+          (stroke (width 0.254) (type default))
+          (fill (type none))))
+      (symbol "SW_Push_Small_1_1"
+        (pin passive line (at -2.54 0 0) (length 1.016)
+          (name "1" (effects (font (size 1.27 1.27))))
+          (number "1" (effects (font (size 1.27 1.27)))))
+        (pin passive line (at 2.54 0 180) (length 1.016)
+          (name "2" (effects (font (size 1.27 1.27))))
+          (number "2" (effects (font (size 1.27 1.27)))))))
+    (symbol "Device:Crystal_Small"
+      (pin_numbers hide)
+      (pin_names (offset 0.254) hide)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "Y"
+        (at 0.762 0.508 0)
+        (effects (font (size 1.27 1.27)) (justify left)))
+      (property "Value" "Crystal_Small"
+        (at 0.762 -1.016 0)
+        (effects (font (size 1.27 1.27)) (justify left)))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects (font (size 1.27 1.27)) hide))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects (font (size 1.27 1.27)) hide))
+      (property "Description" "Crystal oscillator, small symbol"
+        (at 0 0 0)
+        (effects (font (size 1.27 1.27)) hide))
+      (property "ki_keywords" "crystal y"
+        (at 0 0 0)
+        (effects (font (size 1.27 1.27)) hide))
+      (symbol "Crystal_Small_0_1"
+        (rectangle (start -1.27 1.905) (end 1.27 -1.905)
+          (stroke (width 0.254) (type default))
+          (fill (type none)))
+        (polyline
+          (pts
+            (xy -1.905 -2.54)
+            (xy -1.905 2.54))
+          (stroke (width 0.254) (type default))
+          (fill (type none)))
+        (polyline
+          (pts
+            (xy 1.905 -2.54)
+            (xy 1.905 2.54))
+          (stroke (width 0.254) (type default))
+          (fill (type none))))
+      (symbol "Crystal_Small_1_1"
+        (pin passive line (at -2.54 0 0) (length 0.635)
+          (name "1" (effects (font (size 1.27 1.27))))
+          (number "1" (effects (font (size 1.27 1.27)))))
+        (pin passive line (at 2.54 0 180) (length 0.635)
+          (name "2" (effects (font (size 1.27 1.27))))
+          (number "2" (effects (font (size 1.27 1.27)))))))
+    (symbol "Connector_Generic:Conn_01x02"
+      (pin_numbers hide)
+      (pin_names (offset 0.254) hide)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "J"
+        (at 0.762 0.508 0)
+        (effects (font (size 1.27 1.27)) (justify left)))
+      (property "Value" "Conn_01x02"
+        (at 0.762 -1.016 0)
+        (effects (font (size 1.27 1.27)) (justify left)))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects (font (size 1.27 1.27)) hide))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects (font (size 1.27 1.27)) hide))
+      (property "Description" "Generic connector, single row"
+        (at 0 0 0)
+        (effects (font (size 1.27 1.27)) hide))
+      (property "ki_keywords" "connector j"
+        (at 0 0 0)
+        (effects (font (size 1.27 1.27)) hide))
+      (symbol "Conn_01x02_0_1"
+        (rectangle (start -2.54 1.27) (end 2.54 -1.27)
+          (stroke (width 0.254) (type default))
+          (fill (type background)))
+        (polyline
+          (pts
+            (xy -1.27 0.635)
+            (xy -1.27 0.635))
+          (stroke (width 0.254) (type default))
+          (fill (type none)))
+        (polyline
+          (pts
+            (xy -1.27 -0.635)
+            (xy -1.27 -0.635))
+          (stroke (width 0.254) (type default))
+          (fill (type none))))
+      (symbol "Conn_01x02_1_1"
+        (pin passive line (at -5.08 0 0) (length 2.54)
+          (name "1" (effects (font (size 1.27 1.27))))
+          (number "1" (effects (font (size 1.27 1.27)))))
+        (pin passive line (at 5.08 0 180) (length 2.54)
+          (name "2" (effects (font (size 1.27 1.27))))
+          (number "2" (effects (font (size 1.27 1.27))))))))
+
+  (symbol (lib_id "Device:U_Small") (at 50 50 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "0c4ac930-bb1c-470c-b384-841e30b7b0d6")
+    (property "Reference" "U1" (at 55 48 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "STM32F103C8T6" (at 55 52 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Package_QFP:LQFP-48_7x7mm_P0.5mm" (at 50 55 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (instances
+      (project ""
+        (path "/"
+          (reference "U1") (unit 1)))))
+
+  (symbol (lib_id "Device:U_Small") (at 75 50 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "dabcb43a-2a57-4ba5-83ff-ae3bd1f9c3ca")
+    (property "Reference" "U2" (at 80 48 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "AMS1117-3.3" (at 80 52 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2" (at 75 55 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (instances
+      (project ""
+        (path "/"
+          (reference "U2") (unit 1)))))
+
+  (symbol (lib_id "Device:R_Small") (at 100 50 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "1f1de02c-1bb0-47b5-a702-d2ba40ae243b")
+    (property "Reference" "R1" (at 105 48 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "10K" (at 105 52 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 100 55 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (instances
+      (project ""
+        (path "/"
+          (reference "R1") (unit 1)))))
+
+  (symbol (lib_id "Device:R_Small") (at 125 50 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "4674d21e-2364-4045-9b7a-f90c864e187c")
+    (property "Reference" "R2" (at 130 48 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "10K" (at 130 52 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 125 55 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (instances
+      (project ""
+        (path "/"
+          (reference "R2") (unit 1)))))
+
+  (symbol (lib_id "Device:R_Small") (at 150 50 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "00e931ca-d8f0-46a2-864f-b6182d9db419")
+    (property "Reference" "R3" (at 155 48 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "330" (at 155 52 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 150 55 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (instances
+      (project ""
+        (path "/"
+          (reference "R3") (unit 1)))))
+
+  (symbol (lib_id "Device:R_Small") (at 50 75 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "51544700-c1f9-454c-8135-3fcc05a1574b")
+    (property "Reference" "R4" (at 55 73 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "330" (at 55 77 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 50 80 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (instances
+      (project ""
+        (path "/"
+          (reference "R4") (unit 1)))))
+
+  (symbol (lib_id "Device:C_Small") (at 75 75 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "7bab389a-6c9e-4c74-ae10-ff2e3051cd4f")
+    (property "Reference" "C1" (at 80 73 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "100nF" (at 80 77 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 75 80 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (instances
+      (project ""
+        (path "/"
+          (reference "C1") (unit 1)))))
+
+  (symbol (lib_id "Device:C_Small") (at 100 75 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "c91ce663-72b6-461b-bfee-6f5e40c05bb7")
+    (property "Reference" "C2" (at 105 73 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "100nF" (at 105 77 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 100 80 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (instances
+      (project ""
+        (path "/"
+          (reference "C2") (unit 1)))))
+
+  (symbol (lib_id "Device:C_Small") (at 125 75 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "48596172-b56b-4357-89c6-bf54893ac8b2")
+    (property "Reference" "C3" (at 130 73 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "10uF" (at 130 77 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 125 80 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (instances
+      (project ""
+        (path "/"
+          (reference "C3") (unit 1)))))
+
+  (symbol (lib_id "Device:C_Small") (at 150 75 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "103c7bb6-ef79-498f-b9c5-194daa332c61")
+    (property "Reference" "C4" (at 155 73 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "22pF" (at 155 77 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 150 80 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (instances
+      (project ""
+        (path "/"
+          (reference "C4") (unit 1)))))
+
+  (symbol (lib_id "Device:C_Small") (at 50 100 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "320765ca-2244-4f2b-ba11-6afe57077015")
+    (property "Reference" "C5" (at 55 98 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "22pF" (at 55 102 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 50 105 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (instances
+      (project ""
+        (path "/"
+          (reference "C5") (unit 1)))))
+
+  (symbol (lib_id "Device:LED_Small") (at 75 100 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "33b98413-4539-49c8-bdf9-6c101be67c5a")
+    (property "Reference" "LED1" (at 80 98 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "Red" (at 80 102 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "LED_SMD:LED_0805_2012Metric" (at 75 105 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (instances
+      (project ""
+        (path "/"
+          (reference "LED1") (unit 1)))))
+
+  (symbol (lib_id "Device:LED_Small") (at 100 100 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "e069e73b-3cb7-4191-941b-131a2389b6be")
+    (property "Reference" "LED2" (at 105 98 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "Green" (at 105 102 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "LED_SMD:LED_0805_2012Metric" (at 100 105 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (instances
+      (project ""
+        (path "/"
+          (reference "LED2") (unit 1)))))
+
+  (symbol (lib_id "Device:LED_Small") (at 125 100 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "205c7902-8b63-42dc-a940-1124248716c4")
+    (property "Reference" "LED3" (at 130 98 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "Blue" (at 130 102 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "LED_SMD:LED_0805_2012Metric" (at 125 105 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (instances
+      (project ""
+        (path "/"
+          (reference "LED3") (unit 1)))))
+
+  (symbol (lib_id "Switch:SW_Push_Small") (at 150 100 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "9906662e-8738-46a2-9929-2285182528c8")
+    (property "Reference" "SW1" (at 155 98 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "RESET" (at 155 102 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Button_Switch_SMD:SW_SPST_SKQG_WithStem" (at 150 105 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (instances
+      (project ""
+        (path "/"
+          (reference "SW1") (unit 1)))))
+
+  (symbol (lib_id "Switch:SW_Push_Small") (at 50 125 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "f76e55ed-c61b-4aba-9f9e-40ee72cf74e3")
+    (property "Reference" "SW2" (at 55 123 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "BOOT" (at 55 127 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Button_Switch_SMD:SW_SPST_SKQG_WithStem" (at 50 130 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (instances
+      (project ""
+        (path "/"
+          (reference "SW2") (unit 1)))))
+
+  (symbol (lib_id "Device:Crystal_Small") (at 75 125 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "b774f411-a345-40f9-a576-2147c27a8810")
+    (property "Reference" "Y1" (at 80 123 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "8MHz" (at 80 127 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Crystal:Crystal_SMD_HC49-SD" (at 75 130 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (instances
+      (project ""
+        (path "/"
+          (reference "Y1") (unit 1)))))
+
+  (symbol (lib_id "Connector_Generic:Conn_01x02") (at 100 125 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "ef6a41cf-e6d7-4e7e-9b75-d30b68793e4d")
+    (property "Reference" "J1" (at 105 123 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "USB-C" (at 105 127 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Connector_USB:USB_C_Receptacle_GCT_USB4085" (at 100 130 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (instances
+      (project ""
+        (path "/"
+          (reference "J1") (unit 1)))))
+
+  (symbol (lib_id "Connector_Generic:Conn_01x02") (at 125 125 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "c7b27883-4e60-43d2-8606-158636c226b2")
+    (property "Reference" "J2" (at 130 123 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "PROG" (at 130 127 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical" (at 125 130 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (instances
+      (project ""
+        (path "/"
+          (reference "J2") (unit 1)))))
+
+  (symbol (lib_id "Connector_Generic:Conn_01x02") (at 150 125 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "588b95a1-4c99-4335-b4da-424cad060e9a")
+    (property "Reference" "J3" (at 155 123 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "GPIO" (at 155 127 0)
+      (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical" (at 150 130 90)
+      (effects (font (size 1.27 1.27)) hide))
+    (instances
+      (project ""
+        (path "/"
+          (reference "J3") (unit 1)))))
+
+  (sheet_instances
+    (path "/" (page "1"))))

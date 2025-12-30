@@ -1,0 +1,454 @@
+(kicad_sch
+  (version 20230819)
+  (generator "BOM Converter")
+  (generator_version "1.0")
+  
+  (uuid "abcdef12-3456-7890-abcd-ef1234567890")
+  
+  (paper "A4")
+  
+  (title_block
+    (title "Complete Schematic with Various Components")
+    (date "2024-01-01")
+    (rev "1.0")
+    (company "Example Corporation")
+    (comment 1 "Comprehensive example with multiple component types")
+    (comment 2 "Includes resistors, capacitors, inductors, and ICs")
+    (comment 3 "Generated from BOM data with proper formatting")
+  )
+  
+  (lib_symbols
+    (symbol "Device:R" 
+      (property "Reference" "R" 
+        (at 0 0 0)
+        (effects (font (size 1.27 1.27)))
+      )
+      (property "Value" "R" 
+        (at 0 0 0)
+        (effects (font (size 1.27 1.27)))
+      )
+      (property "Footprint" "" 
+        (at 0 0 0)
+        (effects (font (size 1.27 1.27)) hide)
+      )
+      (property "Datasheet" "~" 
+        (at 0 0 0)
+        (effects (font (size 1.27 1.27)) hide)
+      )
+    )
+    
+    (symbol "Device:C" 
+      (property "Reference" "C" 
+        (at 0 0 0)
+        (effects (font (size 1.27 1.27)))
+      )
+      (property "Value" "C" 
+        (at 0 0 0)
+        (effects (font (size 1.27 1.27)))
+      )
+      (property "Footprint" "" 
+        (at 0 0 0)
+        (effects (font (size 1.27 1.27)) hide)
+      )
+      (property "Datasheet" "~" 
+        (at 0 0 0)
+        (effects (font (size 1.27 1.27)) hide)
+      )
+    )
+    
+    (symbol "Device:L" 
+      (property "Reference" "L" 
+        (at 0 0 0)
+        (effects (font (size 1.27 1.27)))
+      )
+      (property "Value" "L" 
+        (at 0 0 0)
+        (effects (font (size 1.27 1.27)))
+      )
+      (property "Footprint" "" 
+        (at 0 0 0)
+        (effects (font (size 1.27 1.27)) hide)
+      )
+      (property "Datasheet" "~" 
+        (at 0 0 0)
+        (effects (font (size 1.27 1.27)) hide)
+      )
+    )
+    
+    (symbol "MCU_ST_STM32F4:STM32F407VGTx" 
+      (property "Reference" "U" 
+        (at 0 0 0)
+        (effects (font (size 1.27 1.27)))
+      )
+      (property "Value" "STM32F407VGTx" 
+        (at 0 0 0)
+        (effects (font (size 1.27 1.27)))
+      )
+      (property "Footprint" "Package_QFP:LQFP-100_14x14mm_P0.5mm" 
+        (at 0 0 0)
+        (effects (font (size 1.27 1.27)) hide)
+      )
+      (property "Datasheet" "https://www.st.com/resource/en/datasheet/stm32f407vg.pdf" 
+        (at 0 0 0)
+        (effects (font (size 1.27 1.27)) hide)
+      )
+    )
+  )
+  
+  ; Resistor R1 - 10kΩ pull-up
+  (symbol 
+    (lib_id "Device:R")
+    (at 50.8 50.8 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "r1-uuid-1234-5678-9abc-def123456789")
+    
+    (property "Reference" "R1" 
+      (at 50.8 48.26 0)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Value" "10k" 
+      (at 50.8 53.34 0)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric" 
+      (at 50.8 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Datasheet" "~" 
+      (at 50.8 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Description" "Resistor 10kΩ ±1% 0805" 
+      (at 50.8 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Manufacturer" "Yageo" 
+      (at 50.8 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Part Number" "RC0805FR-0710KL" 
+      (at 50.8 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    
+    (pin "1" (uuid "r1-pin1-uuid-1111-2222-3333-444444444444"))
+    (pin "2" (uuid "r1-pin2-uuid-5555-6666-7777-888888888888"))
+    
+    (instances
+      (project "complete_example"
+        (path "/"
+          (reference "R1")
+          (unit 1)
+        )
+      )
+    )
+  )
+  
+  ; Resistor R2 - 1kΩ current limiting
+  (symbol 
+    (lib_id "Device:R")
+    (at 63.5 50.8 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "r2-uuid-abcd-ef12-3456-789012345678")
+    
+    (property "Reference" "R2" 
+      (at 63.5 48.26 0)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Value" "1k" 
+      (at 63.5 53.34 0)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric" 
+      (at 63.5 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Datasheet" "~" 
+      (at 63.5 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Description" "Resistor 1kΩ ±1% 0805" 
+      (at 63.5 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Manufacturer" "Yageo" 
+      (at 63.5 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Part Number" "RC0805FR-071KL" 
+      (at 63.5 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    
+    (pin "1" (uuid "r2-pin1-uuid-aaaa-bbbb-cccc-dddddddddddd"))
+    (pin "2" (uuid "r2-pin2-uuid-eeee-ffff-0000-111111111111"))
+    
+    (instances
+      (project "complete_example"
+        (path "/"
+          (reference "R2")
+          (unit 1)
+        )
+      )
+    )
+  )
+  
+  ; Capacitor C1 - 100nF decoupling
+  (symbol 
+    (lib_id "Device:C")
+    (at 76.2 50.8 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "c1-uuid-2468-1357-9024-681357902468")
+    
+    (property "Reference" "C1" 
+      (at 76.2 48.26 0)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Value" "100nF" 
+      (at 76.2 53.34 0)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric" 
+      (at 76.2 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Datasheet" "~" 
+      (at 76.2 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Description" "Capacitor 100nF ±10% X7R 0805" 
+      (at 76.2 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Manufacturer" "Murata" 
+      (at 76.2 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Part Number" "GRM21BR71H104KA01L" 
+      (at 76.2 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Voltage" "50V" 
+      (at 76.2 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    
+    (pin "1" (uuid "c1-pin1-uuid-3333-4444-5555-666666666666"))
+    (pin "2" (uuid "c1-pin2-uuid-7777-8888-9999-000000000000"))
+    
+    (instances
+      (project "complete_example"
+        (path "/"
+          (reference "C1")
+          (unit 1)
+        )
+      )
+    )
+  )
+  
+  ; Capacitor C2 - 10µF bulk capacitor
+  (symbol 
+    (lib_id "Device:C")
+    (at 88.9 50.8 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "c2-uuid-1357-2468-9024-681357902468")
+    
+    (property "Reference" "C2" 
+      (at 88.9 48.26 0)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Value" "10µF" 
+      (at 88.9 53.34 0)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Footprint" "Capacitor_SMD:C_1206_3216Metric" 
+      (at 88.9 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Datasheet" "~" 
+      (at 88.9 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Description" "Capacitor 10µF ±20% X5R 1206" 
+      (at 88.9 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Manufacturer" "Samsung" 
+      (at 88.9 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Part Number" "CL31A106KBHNNNE" 
+      (at 88.9 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Voltage" "25V" 
+      (at 88.9 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    
+    (pin "1" (uuid "c2-pin1-uuid-bbbb-cccc-dddd-eeeeeeeeeeee"))
+    (pin "2" (uuid "c2-pin2-uuid-ffff-0000-1111-222222222222"))
+    
+    (instances
+      (project "complete_example"
+        (path "/"
+          (reference "C2")
+          (unit 1)
+        )
+      )
+    )
+  )
+  
+  ; Inductor L1 - 10µH filter
+  (symbol 
+    (lib_id "Device:L")
+    (at 101.6 50.8 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "l1-uuid-9876-5432-1098-765432109876")
+    
+    (property "Reference" "L1" 
+      (at 101.6 48.26 0)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Value" "10µH" 
+      (at 101.6 53.34 0)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Footprint" "Inductor_SMD:L_0805_2012Metric" 
+      (at 101.6 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Datasheet" "~" 
+      (at 101.6 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Description" "Inductor 10µH ±20% 0805" 
+      (at 101.6 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Manufacturer" "Taiyo Yuden" 
+      (at 101.6 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Part Number" "NR8040T100M" 
+      (at 101.6 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Current" "500mA" 
+      (at 101.6 50.8 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    
+    (pin "1" (uuid "l1-pin1-uuid-cccc-dddd-eeee-ffffffffffff"))
+    (pin "2" (uuid "l1-pin2-uuid-0000-1111-2222-333333333333"))
+    
+    (instances
+      (project "complete_example"
+        (path "/"
+          (reference "L1")
+          (unit 1)
+        )
+      )
+    )
+  )
+  
+  ; Microcontroller U1 - STM32F407VGTx
+  (symbol 
+    (lib_id "MCU_ST_STM32F4:STM32F407VGTx")
+    (at 127 76.2 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "u1-uuid-abcd-ef12-3456-789012345678")
+    
+    (property "Reference" "U1" 
+      (at 127 73.66 0)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Value" "STM32F407VGTx" 
+      (at 127 78.74 0)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Footprint" "Package_QFP:LQFP-100_14x14mm_P0.5mm" 
+      (at 127 76.2 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Datasheet" "https://www.st.com/resource/en/datasheet/stm32f407vg.pdf" 
+      (at 127 76.2 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Description" "STMicroelectronics ARM Cortex-M4 MCU, 1024KB flash, 192KB RAM, 168MHz, LQFP-100" 
+      (at 127 76.2 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Manufacturer" "STMicroelectronics" 
+      (at 127 76.2 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Part Number" "STM32F407VGT6" 
+      (at 127 76.2 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    
+    (pin "1" (uuid "u1-pin1-uuid-dddd-eeee-ffff-000000000000"))
+    (pin "2" (uuid "u1-pin2-uuid-1111-2222-3333-444444444444"))
+    ; Additional pins would be defined here...
+    
+    (instances
+      (project "complete_example"
+        (path "/"
+          (reference "U1")
+          (unit 1)
+        )
+      )
+    )
+  )
+  
+  ; Wires connecting components
+  (wire (pts (xy 58.42 50.8) (xy 60.96 50.8)) (stroke (width 0) (type default)))
+  (wire (pts (xy 66.04 50.8) (xy 73.66 50.8)) (stroke (width 0) (type default)))
+  (wire (pts (xy 78.74 50.8) (xy 86.36 50.8)) (stroke (width 0) (type default)))
+  (wire (pts (xy 91.44 50.8) (xy 99.06 50.8)) (stroke (width 0) (type default)))
+  (wire (pts (xy 104.14 50.8) (xy 111.76 50.8)) (stroke (width 0) (type default)))
+  
+  ; Power connections
+  (wire (pts (xy 50.8 45.72) (xy 50.8 48.26)) (stroke (width 0) (type default)))
+  (wire (pts (xy 76.2 45.72) (xy 76.2 48.26)) (stroke (width 0) (type default)))
+  (wire (pts (xy 88.9 45.72) (xy 88.9 48.26)) (stroke (width 0) (type default)))
+  
+  ; Ground connections
+  (wire (pts (xy 50.8 53.34) (xy 50.8 55.88)) (stroke (width 0) (type default)))
+  (wire (pts (xy 76.2 53.34) (xy 76.2 55.88)) (stroke (width 0) (type default)))
+  (wire (pts (xy 88.9 53.34) (xy 88.9 55.88)) (stroke (width 0) (type default)))
+  
+  ; Global labels for power and ground
+  (global_label "VCC" (shape input) (at 50.8 45.72 90) (fields_autoplaced)
+    (effects (font (size 1.27 1.27)) (justify left))
+    (uuid "vcc-label-uuid-1234-5678-9abc-def123456789")
+  )
+  
+  (global_label "GND" (shape input) (at 50.8 55.88 270) (fields_autoplaced)
+    (effects (font (size 1.27 1.27)) (justify right))
+    (uuid "gnd-label-uuid-9876-5432-1098-765432109876")
+  )
+  
+  (sheet_instances
+    (path "/" (page "1"))
+  )
+)

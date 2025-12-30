@@ -1,0 +1,84 @@
+{
+  "components": [
+    {
+      "reference": "R1",
+      "value": "10k",
+      "footprint": "0805",
+      "quantity": 1,
+      "manufacturer": "Yageo",
+      "part_number": "RC0805FR-0710KL",
+      "description": "Resistor SMD 0805",
+      "datasheet": "https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_11.pdf"
+    },
+    {
+      "reference": "R2",
+      "value": "4.7k",
+      "footprint": "0805",
+      "quantity": 1,
+      "manufacturer": "Yageo",
+      "part_number": "RC0805FR-074K7L",
+      "description": "Resistor SMD 0805",
+      "datasheet": "https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_11.pdf"
+    },
+    {
+      "reference": "C1",
+      "value": "100n",
+      "footprint": "0805",
+      "quantity": 1,
+      "manufacturer": "Kemet",
+      "part_number": "C0805C104K5RACTU",
+      "description": "Capacitor SMD 0805",
+      "datasheet": "https://content.kemet.com/datasheets/KEM_C1002_X7R_SMD.pdf"
+    },
+    {
+      "reference": "C2",
+      "value": "10u",
+      "footprint": "0805",
+      "quantity": 1,
+      "manufacturer": "Kemet",
+      "part_number": "C0805C106K8PACTU",
+      "description": "Capacitor SMD 0805",
+      "datasheet": "https://content.kemet.com/datasheets/KEM_C1002_X7R_SMD.pdf"
+    },
+    {
+      "reference": "LED1",
+      "value": "Red",
+      "footprint": "0805",
+      "quantity": 1,
+      "manufacturer": "Kingbright",
+      "part_number": "APT2012EC",
+      "description": "LED SMD 0805",
+      "datasheet": "https://www.kingbrightusa.com/images/catalog/SPEC/APT2012EC.pdf"
+    },
+    {
+      "reference": "D1",
+      "value": "1N4148",
+      "footprint": "SOD-123",
+      "quantity": 1,
+      "manufacturer": "Diodes Inc",
+      "part_number": "1N4148W-7-F",
+      "description": "Diode SMD SOD-123",
+      "datasheet": "https://www.diodes.com/assets/Datasheets/ds30086.pdf"
+    },
+    {
+      "reference": "Q1",
+      "value": "2N2222",
+      "footprint": "SOT-23",
+      "quantity": 1,
+      "manufacturer": "ON Semi",
+      "part_number": "MMBT2222ALT1G",
+      "description": "Transistor NPN SOT-23",
+      "datasheet": "https://www.onsemi.com/pub/Collateral/MMBT2222ALT1-D.PDF"
+    },
+    {
+      "reference": "U1",
+      "value": "LM358",
+      "footprint": "SOIC-8",
+      "quantity": 1,
+      "manufacturer": "Texas Instruments",
+      "part_number": "LM358DR",
+      "description": "Op Amp Dual SOIC-8",
+      "datasheet": "https://www.ti.com/lit/ds/symlink/lm358.pdf"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+Reference,Value,Footprint,Quantity,Manufacturer,Part Number,Description,Datasheet
+,10k,0805,1,Yageo,RC0805FR-0710KL,Resistor missing reference,https://www.yageo.com/datasheet
+R1,,0805,1,Yageo,RC0805FR-0710KL,Resistor missing value,https://www.yageo.com/datasheet
+R2,4.7k,,1,Yageo,RC0805FR-074K7L,Resistor missing footprint,https://www.yageo.com/datasheet
+R3,100,0805,invalid,Yageo,RC0805FR-07100RL,Resistor invalid quantity,https://www.yageo.com/datasheet
+R4,1M,0805,-5,Yageo,RC0805FR-071ML,Resistor negative quantity,https://www.yageo.com/datasheet
+R5,0R,0805,0,Yageo,RC0805JR-070RL,Resistor zero quantity,https://www.yageo.com/datasheet
+INVALID_REF_123!@#,10k,0805,1,Yageo,RC0805FR-0710KL,Invalid reference with special chars,https://www.yageo.com/datasheet
+123R,10k,0805,1,Yageo,RC0805FR-0710KL,Invalid reference starting with number,https://www.yageo.com/datasheet
+R_INVALID_LONG_REFERENCE_NAME_THAT_EXCEEDS_NORMAL_LIMITS,10k,0805,1,Yageo,RC0805FR-0710KL,Very long reference name,https://www.yageo.com/datasheet
+R6,INVALID_VALUE_WITH_SPECIAL_CHARS!@#$%,0805,1,Yageo,RC0805FR-0710KL,Invalid value with special chars,https://www.yageo.com/datasheet
+R7,10k,INVALID_FOOTPRINT_WITH_SPECIAL_CHARS!@#$%,1,Yageo,RC0805FR-0710KL,Invalid footprint with special chars,https://www.yageo.com/datasheet
+R8,10k,0805,1,INVALID_MANUFACTURER_WITH_SPECIAL_CHARS!@#$%,RC0805FR-0710KL,Invalid manufacturer with special chars,https://www.yageo.com/datasheet
+R9,10k,0805,1,Yageo,INVALID_PART_NUMBER_WITH_SPECIAL_CHARS!@#$%,Invalid part number with special chars,https://www.yageo.com/datasheet
+R10,10k,0805,1,Yageo,RC0805FR-0710KL,Invalid datasheet URL,invalid_url_without_protocol
+R11,10k,0805,1,Yageo,RC0805FR-0710KL,Resistor with extra commas,https://www.yageo.com/datasheet,extra,field,values
+R12,10k,0805,1,Yageo,RC0805FR-0710KL,Resistor with missing fields
+R13,10k,0805,1,Yageo,RC0805FR-0710KL,Resistor with SQL injection'; DROP TABLE components;--,https://www.yageo.com/datasheet
+R14,10k,0805,1,Yageo,RC0805FR-0710KL,Resistor with XSS <script>alert('xss')</script>,https://www.yageo.com/datasheet
+R15,10k,0805,1,Yageo,RC0805FR-0710KL,Resistor with HTML <b>bold</b> tags,https://www.yageo.com/datasheet
+R16,10k,0805,1,Yageo,RC0805FR-0710KL,Resistor with path traversal ../../../etc/passwd,https://www.yageo.com/datasheet
+R17,10k,0805,1,Yageo,RC0805FR-0710KL,Resistor with null bytes R17,https://www.yageo.com/datasheet
+R18,10k,0805,1,Yageo,RC0805FR-0710KL,Resistor with control chars  ,https://www.yageo.com/datasheet
+R19,10k,0805,1000000,Yageo,RC0805FR-0710KL,Resistor with very large quantity,https://www.yageo.com/datasheet
+R20,10k,0805,1,Yageo,RC0805FR-0710KL,Resistor with very long description that exceeds normal limits and contains many words to test the handling of extremely long text fields that might cause buffer overflows or other issues in the parsing system when dealing with unexpectedly large amounts of data,https://www.yageo.com/datasheet

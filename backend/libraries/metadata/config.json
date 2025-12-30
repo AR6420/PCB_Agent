@@ -1,0 +1,94 @@
+{
+  "library_configuration": {
+    "auto_update_enabled": true,
+    "update_interval_hours": 24,
+    "max_download_retries": 3,
+    "download_timeout_seconds": 300,
+    "force_update_on_startup": false,
+    "background_initialization": true
+  },
+  "repository_urls": {
+    "kicad_symbols": "https://gitlab.com/kicad/libraries/kicad-symbols",
+    "kicad_footprints": "https://gitlab.com/kicad/libraries/kicad-footprints"
+  },
+  "storage_settings": {
+    "cache_directory": "cache",
+    "symbols_directory": "symbols",
+    "footprints_directory": "footprints",
+    "models_3d_directory": "3d_models",
+    "metadata_directory": "metadata",
+    "indexes_directory": "indexes",
+    "categories_directory": "categories"
+  },
+  "search_settings": {
+    "max_search_results": 100,
+    "enable_fuzzy_search": true,
+    "search_timeout_seconds": 30,
+    "index_rebuild_interval_hours": 168
+  },
+  "component_mapping": {
+    "auto_create_mappings": true,
+    "confidence_threshold": 0.7,
+    "mapping_algorithms": ["name_similarity", "footprint_reference", "category_match"]
+  },
+  "categories": {
+    "resistor": {
+      "keywords": ["resistor", "res", "r_", "chip"],
+      "default_footprints": ["R_0805", "R_0603", "R_1206"]
+    },
+    "capacitor": {
+      "keywords": ["capacitor", "cap", "c_", "chip"],
+      "default_footprints": ["C_0805", "C_0603", "C_1206"]
+    },
+    "inductor": {
+      "keywords": ["inductor", "ind", "l_", "chip"],
+      "default_footprints": ["L_0805", "L_0603", "L_1206"]
+    },
+    "diode": {
+      "keywords": ["diode", "led", "d_", "sod", "sma"],
+      "default_footprints": ["D_0805", "LED_0805", "D_SMA"]
+    },
+    "transistor": {
+      "keywords": ["transistor", "mosfet", "bjt", "sot", "to-"],
+      "default_footprints": ["SOT-23", "SOT-223", "TO-220"]
+    },
+    "ic": {
+      "keywords": ["ic", "mcu", "cpu", "bga", "qfp", "soic"],
+      "default_footprints": ["SOIC-8", "QFP-32", "BGA-64"]
+    },
+    "connector": {
+      "keywords": ["connector", "conn", "header", "socket"],
+      "default_footprints": ["Pin_Header_Straight", "Pin_Header_Angled"]
+    },
+    "switch": {
+      "keywords": ["switch", "button", "tactile", "dip"],
+      "default_footprints": ["SW_Push", "SW_DIP"]
+    },
+    "crystal": {
+      "keywords": ["crystal", "oscillator", "xtal"],
+      "default_footprints": ["Crystal_HC49", "Oscillator_DIP-8"]
+    },
+    "fuse": {
+      "keywords": ["fuse", "f_"],
+      "default_footprints": ["Fuse_1206", "Fuse_0603"]
+    }
+  },
+  "validation": {
+    "validate_symbols": true,
+    "validate_footprints": true,
+    "strict_parsing": false,
+    "ignore_parse_errors": true
+  },
+  "performance": {
+    "max_concurrent_downloads": 4,
+    "database_cache_size": 1000,
+    "enable_compression": true,
+    "lazy_loading": true
+  },
+  "logging": {
+    "log_level": "INFO",
+    "log_file": "library_manager.log",
+    "max_log_size_mb": 10,
+    "log_rotation_count": 5
+  }
+}
